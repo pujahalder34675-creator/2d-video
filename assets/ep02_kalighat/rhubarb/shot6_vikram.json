@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "soundFile": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/rhubarb/shot6_vikram.wav",
+    "duration": 5.76
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.31, "value": "X" },
+    { "start": 0.31, "end": 0.74, "value": "C" },
+    { "start": 0.74, "end": 1.27, "value": "X" },
+    { "start": 1.27, "end": 1.32, "value": "B" },
+    { "start": 1.32, "end": 1.36, "value": "D" },
+    { "start": 1.36, "end": 1.43, "value": "F" },
+    { "start": 1.43, "end": 1.57, "value": "A" },
+    { "start": 1.57, "end": 1.68, "value": "C" },
+    { "start": 1.68, "end": 1.96, "value": "B" },
+    { "start": 1.96, "end": 2.10, "value": "D" },
+    { "start": 2.10, "end": 2.24, "value": "F" },
+    { "start": 2.24, "end": 2.38, "value": "C" },
+    { "start": 2.38, "end": 2.45, "value": "E" },
+    { "start": 2.45, "end": 2.52, "value": "B" },
+    { "start": 2.52, "end": 3.12, "value": "X" },
+    { "start": 3.12, "end": 3.19, "value": "B" },
+    { "start": 3.19, "end": 3.26, "value": "F" },
+    { "start": 3.26, "end": 3.68, "value": "D" },
+    { "start": 3.68, "end": 3.75, "value": "F" },
+    { "start": 3.75, "end": 4.17, "value": "B" },
+    { "start": 4.17, "end": 4.38, "value": "C" },
+    { "start": 4.38, "end": 5.01, "value": "B" },
+    { "start": 5.01, "end": 5.15, "value": "C" },
+    { "start": 5.15, "end": 5.29, "value": "E" },
+    { "start": 5.29, "end": 5.76, "value": "X" }
+  ]
+}

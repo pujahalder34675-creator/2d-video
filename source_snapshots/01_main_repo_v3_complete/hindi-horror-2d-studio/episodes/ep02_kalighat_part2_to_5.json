@@ -1,0 +1,486 @@
+{
+  "episode_id": "ep02_kalighat_part2_to_5",
+  "title": "Kalighat Gaon \u2014 Parts 2 to 5 Extension",
+  "duration": 119.33,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/audio/ep02_part2_5_master.wav",
+  "shots": [
+    {
+      "id": "k_s1",
+      "start": 0.0,
+      "end": 3.737,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.1,
+      "zoom1": 1.14,
+      "fade_in": 0.3,
+      "characters": [
+        {
+          "id": "chaukidar_kaka",
+          "x": 530,
+          "bottom_y": 1570,
+          "height": 1520,
+          "night_tint": 0.96
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "k_s2",
+      "start": 3.737,
+      "end": 9.45,
+      "type": "scene",
+      "bg": "village_dirt_road_night",
+      "zoom0": 1.0,
+      "zoom1": 1.05,
+      "fade_in": 0.2,
+      "fade_out": 0.25,
+      "characters": [
+        {
+          "id": "kaka_back",
+          "x": 465,
+          "x1": 650,
+          "bottom_y": 700,
+          "bottom_y1": 575,
+          "height": 580,
+          "height1": 430,
+          "night_tint": 0.9,
+          "walk_stride": true
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "k_s3",
+      "start": 9.45,
+      "end": 14.948,
+      "type": "hut_door_entry",
+      "bg": "hut_door_closed_night",
+      "zoom0": 1.0,
+      "zoom1": 1.07,
+      "fade_in": 0.25,
+      "fade_out": 0.2,
+      "characters": [],
+      "storm_rain": true,
+      "rain_intensity": 1.0,
+      "wind_sway": true,
+      "wind_strength": 1.2,
+      "walker_id": "kaka_back"
+    },
+    {
+      "id": "k_s4",
+      "start": 14.948,
+      "end": 20.473,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.1,
+      "zoom1": 1.15,
+      "fade_in": 0.15,
+      "characters": [
+        {
+          "id": "meera",
+          "x": 540,
+          "bottom_y": 1540,
+          "height": 1550,
+          "rhubarb": "kg2_02_meera",
+          "night_tint": 0.97
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "k_s5",
+      "start": 20.473,
+      "end": 29.33,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.1,
+      "zoom1": 1.16,
+      "fade_out": 0.25,
+      "characters": [
+        {
+          "id": "vikram",
+          "x": 585,
+          "bottom_y": 1790,
+          "height": 1760,
+          "rhubarb": "kg2_03_vikram",
+          "night_tint": 0.97
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "k_s6",
+      "start": 29.33,
+      "end": 34.301,
+      "type": "front_car_approach",
+      "bg": "village_dirt_road_night",
+      "car_prop": "red_suv_front",
+      "w0": 290,
+      "w1": 660,
+      "x0": 640,
+      "x1": 640,
+      "y0": 545,
+      "y1": 725,
+      "fade_in": 0.25,
+      "fade_out": 0.25,
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "k_s7",
+      "start": 34.301,
+      "end": 38.207,
+      "type": "scene",
+      "bg": "village_aerial_day",
+      "zoom0": 1.02,
+      "zoom1": 1.1,
+      "fade_in": 0.25,
+      "fade_out": 0.25,
+      "characters": []
+    },
+    {
+      "id": "k_s8",
+      "start": 38.207,
+      "end": 42.469,
+      "type": "scene",
+      "bg": "wedding_women_dholak",
+      "zoom0": 1.0,
+      "zoom1": 1.04,
+      "fade_in": 0.2,
+      "fade_out": 0.2,
+      "characters": [],
+      "living_dholak": true
+    },
+    {
+      "id": "k_s9",
+      "start": 42.469,
+      "end": 47.085,
+      "type": "scene",
+      "bg": "wedding_courtyard_dusk",
+      "zoom0": 1.06,
+      "zoom1": 1.02,
+      "pan_x0": 0.3,
+      "pan_x1": 0.5,
+      "fade_in": 0.2,
+      "characters": [
+        {
+          "id": "bua",
+          "x": 200,
+          "bottom_y": 925,
+          "height": 865,
+          "night_tint": 0.99
+        },
+        {
+          "id": "tauji",
+          "x": 455,
+          "bottom_y": 945,
+          "height": 900,
+          "night_tint": 0.99
+        },
+        {
+          "id": "vikram",
+          "x": 1150,
+          "x1": 940,
+          "bottom_y": 945,
+          "height": 900,
+          "night_tint": 0.99
+        },
+        {
+          "id": "meera",
+          "x": 1340,
+          "x1": 1145,
+          "bottom_y": 925,
+          "height": 860,
+          "mirror": true,
+          "night_tint": 0.99
+        }
+      ]
+    },
+    {
+      "id": "k_s10",
+      "start": 47.085,
+      "end": 52.944,
+      "type": "scene",
+      "bg": "wedding_courtyard_dusk",
+      "zoom0": 1.15,
+      "zoom1": 1.2,
+      "pan_x0": 0.6,
+      "pan_x1": 0.6,
+      "characters": [
+        {
+          "id": "vikram",
+          "x": 470,
+          "bottom_y": 1140,
+          "height": 1110,
+          "rhubarb": "kg2_05_vikram",
+          "night_tint": 0.99
+        },
+        {
+          "id": "meera",
+          "x": 920,
+          "bottom_y": 1115,
+          "height": 1070,
+          "mirror": true,
+          "night_tint": 0.99
+        }
+      ]
+    },
+    {
+      "id": "k_s11",
+      "start": 52.944,
+      "end": 64.654,
+      "type": "scene",
+      "bg": "wedding_courtyard_dusk",
+      "zoom0": 1.22,
+      "zoom1": 1.28,
+      "pan_x0": 0.25,
+      "pan_x1": 0.25,
+      "characters": [
+        {
+          "id": "bua",
+          "x": 540,
+          "bottom_y": 1590,
+          "height": 1570,
+          "rhubarb": "kg2_06_bua",
+          "night_tint": 0.99
+        }
+      ]
+    },
+    {
+      "id": "k_s12",
+      "start": 64.654,
+      "end": 75.314,
+      "type": "scene",
+      "bg": "house_interior_door",
+      "zoom0": 1.12,
+      "zoom1": 1.18,
+      "pan_x0": 0.55,
+      "pan_x1": 0.58,
+      "characters": [
+        {
+          "id": "tauji",
+          "x": 450,
+          "bottom_y": 1340,
+          "height": 1320,
+          "rhubarb": "kg2_07_tauji",
+          "night_tint": 0.99
+        },
+        {
+          "id": "bua",
+          "x": 950,
+          "bottom_y": 1310,
+          "height": 1270,
+          "mirror": true,
+          "night_tint": 0.99
+        }
+      ]
+    },
+    {
+      "id": "k_s13",
+      "start": 75.314,
+      "end": 83.196,
+      "type": "scene",
+      "bg": "house_interior_door",
+      "zoom0": 1.15,
+      "zoom1": 1.2,
+      "pan_x0": 0.18,
+      "pan_x1": 0.18,
+      "characters": [
+        {
+          "id": "meera",
+          "x": 400,
+          "bottom_y": 1150,
+          "height": 1110,
+          "expression": "smile",
+          "night_tint": 0.99
+        },
+        {
+          "id": "vikram",
+          "x": 860,
+          "bottom_y": 1180,
+          "height": 1160,
+          "rhubarb": "kg2_08_vikram",
+          "night_tint": 0.99
+        }
+      ]
+    },
+    {
+      "id": "k_s14",
+      "start": 83.196,
+      "end": 86.964,
+      "type": "scene",
+      "bg": "bike_key_table",
+      "zoom0": 1.0,
+      "zoom1": 1.18,
+      "fade_in": 0.15,
+      "fade_out": 0.2,
+      "characters": []
+    },
+    {
+      "id": "k_s15",
+      "start": 86.964,
+      "end": 91.269,
+      "type": "scene",
+      "bg": "swamp_pond_night",
+      "zoom0": 1.0,
+      "zoom1": 1.1,
+      "mist_overlay": true,
+      "fade_in": 0.25,
+      "fade_out": 0.25,
+      "characters": [],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "k_s16",
+      "start": 91.269,
+      "end": 98.266,
+      "type": "driving_bike",
+      "bike_prop": "bike_riders_kalighat",
+      "wheel_meta": {
+        "front": [
+          147,
+          588,
+          96
+        ],
+        "rear": [
+          748,
+          588,
+          96
+        ]
+      },
+      "scroll_speed": 480.0,
+      "bike_x": 790,
+      "bike_y": 445,
+      "bike_w": 640,
+      "fade_in": 0.2,
+      "fade_out": 0.2,
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "k_s17",
+      "start": 98.266,
+      "end": 104.187,
+      "type": "scene",
+      "bg": "giant_banyan_night",
+      "zoom0": 1.0,
+      "zoom1": 1.08,
+      "fade_in": 0.2,
+      "fade_out": 0.15,
+      "characters": [
+        {
+          "id": "sadhu_baba",
+          "x": 775,
+          "bottom_y": 695,
+          "height": 540,
+          "expression": "eyes_closed",
+          "night_tint": 0.96
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "k_s18",
+      "start": 104.187,
+      "end": 107.416,
+      "type": "driving_bike",
+      "bike_prop": "bike_riders_kalighat",
+      "wheel_meta": {
+        "front": [
+          147,
+          588,
+          96
+        ],
+        "rear": [
+          748,
+          588,
+          96
+        ]
+      },
+      "scroll_speed": 420.0,
+      "brake": true,
+      "bike_x": 1160,
+      "bike_y": 290,
+      "bike_w": 1220,
+      "fade_in": 0.1,
+      "fade_out": 0.1,
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "k_s19",
+      "start": 107.416,
+      "end": 110.107,
+      "type": "scene",
+      "bg": "giant_banyan_night",
+      "zoom0": 1.18,
+      "zoom1": 1.24,
+      "pan_x0": 0.65,
+      "pan_x1": 0.65,
+      "characters": [
+        {
+          "id": "sadhu_baba",
+          "x": 650,
+          "bottom_y": 1120,
+          "height": 1060,
+          "night_tint": 0.98
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "k_s20",
+      "start": 110.107,
+      "end": 119.33,
+      "type": "scene",
+      "bg": "giant_banyan_night",
+      "zoom0": 1.24,
+      "zoom1": 1.32,
+      "pan_x0": 0.65,
+      "pan_x1": 0.65,
+      "fade_out": 0.5,
+      "characters": [
+        {
+          "id": "sadhu_baba",
+          "x": 650,
+          "bottom_y": 1120,
+          "height": 1060,
+          "rhubarb": "kg2_10_sadhu",
+          "night_tint": 0.98
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    }
+  ]
+}

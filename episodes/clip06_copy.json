@@ -1,0 +1,163 @@
+{
+  "episode_id": "clip06_copy",
+  "duration": 60.0,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/clips_ref/clip_06/ref_audio.wav",
+  "shots": [
+    {
+      "id": "c6_s1",
+      "start": 0.0,
+      "end": 4.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.12,
+      "zoom1": 1.16,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 580,
+          "bottom_y": 1700,
+          "height": 1720,
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "c6_s2",
+      "start": 4.0,
+      "end": 7.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.04,
+      "zoom1": 1.08,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 450,
+          "bottom_y": 960,
+          "height": 910,
+          "rhubarb": "c6_s2_atul",
+          "night_tint": 0.96
+        },
+        {
+          "id": "shikha",
+          "x": 880,
+          "bottom_y": 950,
+          "height": 880,
+          "mirror": true,
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "c6_s3",
+      "start": 7.0,
+      "end": 18.0,
+      "type": "scene",
+      "bg": "giant_banyan_night",
+      "zoom0": 1.04,
+      "zoom1": 1.18,
+      "characters": [
+        {
+          "id": "sadhu_baba",
+          "x": 660,
+          "bottom_y": 950,
+          "height": 840,
+          "rhubarb": "c6_s3_sadhu",
+          "night_tint": 0.97
+        }
+      ]
+    },
+    {
+      "id": "c6_s4",
+      "start": 18.0,
+      "end": 23.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.12,
+      "zoom1": 1.16,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 580,
+          "bottom_y": 1700,
+          "height": 1720,
+          "rhubarb": "c6_s4_atul",
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "c6_s5",
+      "start": 23.0,
+      "end": 29.0,
+      "type": "scene",
+      "bg": "giant_banyan_night",
+      "zoom0": 1.18,
+      "zoom1": 1.26,
+      "characters": [
+        {
+          "id": "sadhu_baba",
+          "x": 650,
+          "bottom_y": 1120,
+          "height": 1060,
+          "rhubarb": "c6_s5_sadhu",
+          "night_tint": 0.98
+        }
+      ]
+    },
+    {
+      "id": "c6_s6",
+      "start": 29.0,
+      "end": 40.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.08,
+      "zoom1": 1.14,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 590,
+          "bottom_y": 1320,
+          "height": 1300,
+          "rhubarb": "c6_s6_atul",
+          "night_tint": 0.97
+        },
+        {
+          "id": "shikha",
+          "x": 790,
+          "bottom_y": 1240,
+          "height": 1180,
+          "mirror": true,
+          "night_tint": 0.94
+        }
+      ]
+    },
+    {
+      "id": "c6_s7",
+      "start": 40.0,
+      "end": 53.0,
+      "type": "front_bike_approach",
+      "bg": "village_dirt_road_night",
+      "bike_prop": "bike_front_chandanpur",
+      "w0": 260,
+      "w1": 520,
+      "y0": 560,
+      "y1": 715,
+      "mist_overlay": true
+    },
+    {
+      "id": "c6_s8",
+      "start": 53.0,
+      "end": 60.0,
+      "type": "front_bike_approach",
+      "bg": "village_dirt_road_night",
+      "bike_prop": "bike_front_chandanpur",
+      "w0": 520,
+      "w1": 620,
+      "y0": 715,
+      "y1": 745,
+      "stall": true
+    }
+  ]
+}

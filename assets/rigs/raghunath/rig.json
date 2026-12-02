@@ -1,0 +1,164 @@
+{
+  "char_id": "raghunath",
+  "style": "painted",
+  "base_scale": 1.02,
+  "joints": {
+    "hip_center": [
+      0,
+      -322
+    ],
+    "hip_far": [
+      -20,
+      -312
+    ],
+    "hip_near": [
+      16,
+      -312
+    ],
+    "shoulder_far": [
+      -38,
+      -482
+    ],
+    "shoulder_near": [
+      38,
+      -482
+    ],
+    "neck": [
+      2,
+      -508
+    ]
+  },
+  "lengths": {
+    "thigh": 150,
+    "shin": 152,
+    "upper_arm": 124,
+    "forearm": 116
+  },
+  "pivots": {
+    "torso": [
+      105,
+      222
+    ],
+    "pelvis": [
+      97,
+      36
+    ],
+    "head": [
+      90,
+      210
+    ],
+    "upper_arm_far": [
+      39,
+      18
+    ],
+    "forearm_far": [
+      33,
+      16
+    ],
+    "upper_arm_near": [
+      39,
+      18
+    ],
+    "forearm_near": [
+      33,
+      16
+    ],
+    "thigh_far": [
+      47,
+      16
+    ],
+    "shin_far": [
+      41,
+      16
+    ],
+    "thigh_near": [
+      47,
+      16
+    ],
+    "shin_near": [
+      41,
+      16
+    ],
+    "hand": [
+      31,
+      12
+    ],
+    "foot": [
+      34,
+      18
+    ]
+  },
+  "face_offsets": {
+    "eyes": [
+      82,
+      82
+    ],
+    "mouth": [
+      116,
+      152
+    ]
+  },
+  "palette": {
+    "skin": [
+      202,
+      141,
+      105
+    ],
+    "shirt": [
+      156,
+      134,
+      85
+    ],
+    "pants": [
+      102,
+      92,
+      65
+    ],
+    "elbow": [
+      156,
+      134,
+      85
+    ]
+  },
+  "face_coords": {
+    "eyes": [
+      [
+        98,
+        108,
+        14
+      ],
+      [
+        142,
+        108,
+        11
+      ]
+    ],
+    "mouth_center": [
+      126,
+      166
+    ],
+    "mouth_cover": [
+      112,
+      158,
+      142,
+      174
+    ]
+  },
+  "can_blink": true,
+  "arm_geom": {
+    "ua_piv": [
+      38,
+      9
+    ],
+    "ua_len": 135,
+    "fa_piv": [
+      16,
+      10
+    ],
+    "fa_len": 117,
+    "hand_piv": [
+      17,
+      11
+    ]
+  }
+}

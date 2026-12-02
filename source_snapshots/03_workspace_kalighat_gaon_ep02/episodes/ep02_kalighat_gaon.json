@@ -1,0 +1,269 @@
+{
+  "episode_id": "ep02_kalighat_gaon",
+  "title": "Kalighat Gaon \u2014 Haunted Banyan Horror Story",
+  "duration": 82.116,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/audio/ep02_master_audio.wav",
+  "shots": [
+    {
+      "id": "shot_01",
+      "start": 0.0,
+      "end": 8.486,
+      "type": "driving_car",
+      "scroll_speed": 430.0,
+      "car_x": 665,
+      "car_y": 505,
+      "car_w": 690,
+      "fade_in": 0.45,
+      "fade_out": 0.3,
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "shot_02",
+      "start": 8.486,
+      "end": 15.527,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.02,
+      "zoom1": 1.07,
+      "pan_x0": 0.5,
+      "pan_x1": 0.5,
+      "parked_car_right": true,
+      "parked_car_x": 965,
+      "parked_car_y": 385,
+      "fade_in": 0.25,
+      "fade_out": 0.3,
+      "characters": [
+        {
+          "id": "meera",
+          "x": 310,
+          "bottom_y": 765,
+          "height": 680,
+          "mirror": false,
+          "night_tint": 0.96,
+          "phase": 0.3
+        },
+        {
+          "id": "vikram",
+          "x": 640,
+          "bottom_y": 775,
+          "height": 715,
+          "mirror": false,
+          "night_tint": 0.96,
+          "phase": 1.4
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "shot_03",
+      "start": 15.527,
+      "end": 25.187,
+      "type": "scene",
+      "bg": "night_forest_pan",
+      "zoom0": 1.18,
+      "zoom1": 1.18,
+      "pan_x0": 0.0,
+      "pan_x1": 1.0,
+      "ease": false,
+      "fade_in": 0.3,
+      "fade_out": 0.3,
+      "characters": [],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "shot_04",
+      "start": 25.187,
+      "end": 33.595,
+      "type": "scene",
+      "bg": "chandanpur_village_sign",
+      "zoom0": 1.18,
+      "zoom1": 1.18,
+      "pan_x0": 1.0,
+      "pan_x1": 0.0,
+      "ease": false,
+      "fade_in": 0.3,
+      "fade_out": 0.3,
+      "characters": []
+    },
+    {
+      "id": "shot_05",
+      "start": 33.595,
+      "end": 39.595,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.04,
+      "zoom1": 1.08,
+      "fade_in": 0.25,
+      "fade_out": 0.15,
+      "characters": [
+        {
+          "id": "meera",
+          "x": 415,
+          "bottom_y": 955,
+          "height": 890,
+          "mirror": false,
+          "night_tint": 0.96,
+          "phase": 0.5
+        },
+        {
+          "id": "vikram",
+          "x": 885,
+          "bottom_y": 970,
+          "height": 930,
+          "mirror": false,
+          "night_tint": 0.96,
+          "phase": 1.8
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "shot_06",
+      "start": 39.595,
+      "end": 45.364,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.12,
+      "zoom1": 1.16,
+      "fade_in": 0.1,
+      "fade_out": 0.1,
+      "characters": [
+        {
+          "id": "vikram",
+          "x": 585,
+          "bottom_y": 1810,
+          "height": 1760,
+          "mirror": false,
+          "rhubarb": "shot6_vikram",
+          "night_tint": 0.97,
+          "phase": 0.2
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "shot_07",
+      "start": 45.364,
+      "end": 70.137,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.1,
+      "zoom1": 1.18,
+      "fade_in": 0.1,
+      "fade_out": 0.15,
+      "characters": [
+        {
+          "id": "chaukidar_kaka",
+          "x": 530,
+          "bottom_y": 1585,
+          "height": 1530,
+          "mirror": false,
+          "rhubarb": "shot7_kaka",
+          "night_tint": 0.97,
+          "phase": 0.7
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "shot_08",
+      "start": 70.137,
+      "end": 75.152,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.04,
+      "zoom1": 1.08,
+      "fade_in": 0.15,
+      "fade_out": 0.15,
+      "characters": [
+        {
+          "id": "meera",
+          "x": 410,
+          "bottom_y": 1095,
+          "height": 1050,
+          "mirror": false,
+          "night_tint": 0.96,
+          "phase": 0.4
+        },
+        {
+          "id": "vikram",
+          "x": 815,
+          "bottom_y": 1115,
+          "height": 1085,
+          "mirror": false,
+          "expression": "smile",
+          "night_tint": 0.96,
+          "phase": 1.6
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    },
+    {
+      "id": "shot_09",
+      "start": 75.152,
+      "end": 82.116,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.02,
+      "zoom1": 1.05,
+      "fade_in": 0.15,
+      "fade_out": 0.5,
+      "characters": [
+        {
+          "id": "chaukidar_kaka",
+          "x": 240,
+          "bottom_y": 815,
+          "height": 715,
+          "mirror": false,
+          "night_tint": 0.96,
+          "phase": 0.1
+        },
+        {
+          "id": "meera",
+          "x": 765,
+          "bottom_y": 795,
+          "height": 685,
+          "mirror": true,
+          "night_tint": 0.96,
+          "phase": 1.0
+        },
+        {
+          "id": "vikram",
+          "x": 1040,
+          "bottom_y": 815,
+          "height": 720,
+          "mirror": false,
+          "rhubarb": "shot9_vikram",
+          "night_tint": 0.96,
+          "phase": 2.1
+        }
+      ],
+      "storm_rain": true,
+      "rain_intensity": 1.15,
+      "wind_sway": true,
+      "wind_strength": 1.2
+    }
+  ]
+}

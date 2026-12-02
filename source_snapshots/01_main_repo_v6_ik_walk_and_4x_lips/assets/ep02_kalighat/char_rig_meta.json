@@ -1,0 +1,345 @@
+{
+  "vikram": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/vikram.png",
+    "skin_rgb": [
+      217,
+      149,
+      100
+    ],
+    "eyes": [
+      [
+        100,
+        120,
+        12,
+        7
+      ],
+      [
+        147,
+        119,
+        13,
+        7
+      ]
+    ],
+    "mouth": [
+      122,
+      172,
+      14,
+      8
+    ],
+    "blink_period": 3.2,
+    "blink_offset": 0.5
+  },
+  "meera": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/meera.png",
+    "skin_rgb": [
+      232,
+      168,
+      125
+    ],
+    "eyes": [
+      [
+        186,
+        108,
+        12,
+        7
+      ],
+      [
+        234,
+        108,
+        11,
+        7
+      ]
+    ],
+    "mouth": [
+      212,
+      157,
+      13,
+      8
+    ],
+    "blink_period": 3.6,
+    "blink_offset": 1.2
+  },
+  "chaukidar_kaka": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/chaukidar_kaka.png",
+    "skin_rgb": [
+      195,
+      127,
+      76
+    ],
+    "eyes": [
+      [
+        255,
+        111,
+        14,
+        8
+      ],
+      [
+        296,
+        111,
+        12,
+        8
+      ]
+    ],
+    "mouth": [
+      285,
+      155,
+      14,
+      5
+    ],
+    "blink_period": 2.9,
+    "blink_offset": 0.8,
+    "mustache_overlap": true
+  },
+  "bua": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/bua.png",
+    "skin_rgb": [
+      234,
+      166,
+      119
+    ],
+    "eyes": [
+      [
+        205,
+        114,
+        18,
+        9
+      ],
+      [
+        260,
+        114,
+        14,
+        9
+      ]
+    ],
+    "mouth": [
+      236,
+      174,
+      18,
+      8
+    ],
+    "blink_period": 3.4,
+    "blink_offset": 0.4
+  },
+  "tauji": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/tauji.png",
+    "skin_rgb": [
+      214,
+      153,
+      108
+    ],
+    "eyes": [
+      [
+        220,
+        116,
+        16,
+        8
+      ],
+      [
+        270,
+        116,
+        13,
+        8
+      ]
+    ],
+    "mouth": [
+      254,
+      168,
+      16,
+      6
+    ],
+    "blink_period": 3.7,
+    "blink_offset": 1.1,
+    "mustache_overlap": true
+  },
+  "kaka_back": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/kaka_back.png",
+    "skin_rgb": [
+      195,
+      127,
+      76
+    ],
+    "eyes": [],
+    "mouth": null
+  },
+  "sadhu_baba": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/sadhu_baba.png",
+    "skin_rgb": [
+      208,
+      142,
+      94
+    ],
+    "eyes": [
+      [
+        403,
+        216,
+        18,
+        8
+      ],
+      [
+        466,
+        216,
+        15,
+        8
+      ]
+    ],
+    "mouth": [
+      442,
+      300,
+      18,
+      10
+    ],
+    "blink_period": 4.2,
+    "blink_offset": 0.3,
+    "mustache_overlap": true
+  },
+  "sukanya_human": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/sukanya_human.png",
+    "skin_rgb": [
+      217,
+      146,
+      96
+    ],
+    "eyes": [
+      [
+        260,
+        114,
+        14,
+        8
+      ],
+      [
+        306,
+        114,
+        14,
+        8
+      ]
+    ],
+    "mouth": [
+      285,
+      165,
+      15,
+      7
+    ],
+    "blink_period": 3.5,
+    "blink_offset": 0.6
+  },
+  "sukanya_demon": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/sukanya_demon.png",
+    "skin_rgb": [
+      172,
+      184,
+      185
+    ],
+    "eyes": [],
+    "mouth": [
+      212,
+      185,
+      18,
+      9
+    ],
+    "blink_period": 99.0,
+    "blink_offset": 0.0
+  },
+  "giant_mud_witch": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/giant_mud_witch.png",
+    "skin_rgb": [
+      71,
+      74,
+      64
+    ],
+    "eyes": [],
+    "mouth": [
+      415,
+      299,
+      32,
+      14
+    ],
+    "blink_period": 99.0,
+    "blink_offset": 0.0
+  },
+  "maya_human": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/maya_human.png",
+    "skin_rgb": [
+      219,
+      160,
+      116
+    ],
+    "eyes": [
+      [
+        96,
+        102,
+        10,
+        6
+      ],
+      [
+        139,
+        101,
+        12,
+        6
+      ]
+    ],
+    "mouth": [
+      122,
+      145,
+      13,
+      8
+    ],
+    "blink_period": 3.5,
+    "blink_offset": 0.6
+  },
+  "maya_demon": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/maya_demon.png",
+    "skin_rgb": [
+      192,
+      201,
+      203
+    ],
+    "eyes": [],
+    "mouth": [
+      264,
+      208,
+      18,
+      9
+    ],
+    "blink_period": 99.0,
+    "blink_offset": 0.0,
+    "fang_mouth": true
+  },
+  "kalighat_dayan": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/kalighat_dayan.png",
+    "skin_rgb": [
+      94,
+      94,
+      81
+    ],
+    "eyes": [],
+    "mouth": [
+      414,
+      254,
+      26,
+      10
+    ],
+    "blink_period": 99.0,
+    "blink_offset": 0.0,
+    "fang_mouth": true
+  },
+  "vikram_back": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/vikram_back.png",
+    "skin_rgb": [
+      217,
+      149,
+      100
+    ],
+    "eyes": [],
+    "mouth": null
+  },
+  "maya_back": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/chars/maya_back.png",
+    "skin_rgb": [
+      210,
+      152,
+      112
+    ],
+    "eyes": [],
+    "mouth": null
+  }
+}

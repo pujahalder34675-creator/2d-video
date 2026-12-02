@@ -1,0 +1,108 @@
+{
+  "episode_id": "clip11_copy",
+  "duration": 60.0,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/clips_ref/clip_11/ref_audio.wav",
+  "shots": [
+    {
+      "id": "c11_s1",
+      "start": 0.0,
+      "end": 6.5,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.04,
+      "zoom1": 1.12,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 340,
+          "bottom_y": 860,
+          "height": 780,
+          "mirror": true,
+          "night_tint": 0.94
+        },
+        {
+          "id": "giant_mud_witch",
+          "x": 860,
+          "bottom_y": 810,
+          "height": 790,
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "c11_s2",
+      "start": 6.5,
+      "end": 26.5,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.12,
+      "zoom1": 1.28,
+      "characters": [
+        {
+          "id": "giant_mud_witch",
+          "x": 640,
+          "bottom_y": 1060,
+          "height": 1060,
+          "night_tint": 0.97
+        }
+      ]
+    },
+    {
+      "id": "c11_s3",
+      "start": 26.5,
+      "end": 44.0,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.14,
+      "zoom1": 1.3,
+      "characters": [
+        {
+          "id": "sukanya_demon",
+          "x": 640,
+          "bottom_y": 1450,
+          "height": 1440,
+          "night_tint": 0.98
+        }
+      ]
+    },
+    {
+      "id": "c11_s4",
+      "start": 44.0,
+      "end": 51.0,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.16,
+      "zoom1": 1.24,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 640,
+          "bottom_y": 1520,
+          "height": 1520,
+          "rhubarb": "c11_s9_atul",
+          "night_tint": 0.95
+        }
+      ]
+    },
+    {
+      "id": "c11_s5",
+      "start": 51.0,
+      "end": 60.0,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.16,
+      "zoom1": 1.24,
+      "characters": [
+        {
+          "id": "sukanya_demon",
+          "x": 680,
+          "bottom_y": 1420,
+          "height": 1400,
+          "rhubarb": "c11_s11_sukanya",
+          "night_tint": 0.98
+        }
+      ]
+    }
+  ]
+}

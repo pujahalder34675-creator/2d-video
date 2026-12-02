@@ -1,0 +1,125 @@
+{
+  "episode_id": "clip12_copy",
+  "duration": 60.0,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/clips_ref/clip_12/ref_audio.wav",
+  "shots": [
+    {
+      "id": "c12_s1",
+      "start": 0.0,
+      "end": 3.5,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.18,
+      "zoom1": 1.24,
+      "characters": [
+        {
+          "id": "sukanya_demon",
+          "x": 680,
+          "bottom_y": 1420,
+          "height": 1400,
+          "rhubarb": "c12_s1_sukanya",
+          "night_tint": 0.98
+        }
+      ]
+    },
+    {
+      "id": "c12_s2",
+      "start": 3.5,
+      "end": 12.0,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.18,
+      "zoom1": 1.32,
+      "characters": [
+        {
+          "id": "giant_mud_witch",
+          "x": 640,
+          "bottom_y": 1260,
+          "height": 1280,
+          "night_tint": 0.99
+        }
+      ]
+    },
+    {
+      "id": "c12_s3",
+      "start": 12.0,
+      "end": 27.0,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.24,
+      "zoom1": 1.38,
+      "characters": [
+        {
+          "id": "giant_mud_witch",
+          "x": 640,
+          "bottom_y": 1340,
+          "height": 1380,
+          "night_tint": 0.99
+        }
+      ]
+    },
+    {
+      "id": "c12_s4",
+      "start": 27.0,
+      "end": 41.0,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.06,
+      "zoom1": 1.14,
+      "characters": [
+        {
+          "id": "giant_mud_witch",
+          "x": 540,
+          "bottom_y": 980,
+          "height": 980,
+          "rhubarb": "c12_s8_witch",
+          "night_tint": 0.99
+        },
+        {
+          "id": "sukanya_demon",
+          "x": 960,
+          "bottom_y": 960,
+          "height": 880,
+          "night_tint": 0.97
+        }
+      ]
+    },
+    {
+      "id": "c12_s5",
+      "start": 41.0,
+      "end": 53.0,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.14,
+      "zoom1": 1.26,
+      "characters": [
+        {
+          "id": "giant_mud_witch",
+          "x": 640,
+          "bottom_y": 1180,
+          "height": 1220,
+          "night_tint": 0.99
+        }
+      ]
+    },
+    {
+      "id": "c12_s6",
+      "start": 53.0,
+      "end": 60.0,
+      "type": "scene",
+      "bg": "black_swamp_close",
+      "zoom0": 1.04,
+      "zoom1": 1.12,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 640,
+          "bottom_y": 1140,
+          "height": 1120,
+          "night_tint": 0.94
+        }
+      ]
+    }
+  ]
+}

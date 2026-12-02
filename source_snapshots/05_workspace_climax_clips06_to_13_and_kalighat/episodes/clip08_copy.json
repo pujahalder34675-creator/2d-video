@@ -1,0 +1,205 @@
+{
+  "episode_id": "clip08_copy",
+  "duration": 60.0,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/clips_ref/clip_08/ref_audio.wav",
+  "shots": [
+    {
+      "id": "c8_s1",
+      "start": 0.0,
+      "end": 7.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.06,
+      "zoom1": 1.1,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 450,
+          "bottom_y": 1060,
+          "height": 1020,
+          "rhubarb": "c8_s1_atul",
+          "night_tint": 0.96
+        },
+        {
+          "id": "shikha",
+          "x": 850,
+          "bottom_y": 1040,
+          "height": 990,
+          "mirror": true,
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "c8_s2",
+      "start": 7.0,
+      "end": 20.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.1,
+      "zoom1": 1.18,
+      "characters": [
+        {
+          "id": "sukanya_human",
+          "x": 640,
+          "bottom_y": 1340,
+          "height": 1320,
+          "rhubarb": "c8_s2_sukanya",
+          "night_tint": 0.98
+        }
+      ]
+    },
+    {
+      "id": "c8_s3",
+      "start": 20.0,
+      "end": 31.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.18,
+      "zoom1": 1.28,
+      "characters": [
+        {
+          "id": "sukanya_human",
+          "x": 640,
+          "bottom_y": 1480,
+          "height": 1460,
+          "night_tint": 0.98
+        }
+      ]
+    },
+    {
+      "id": "c8_s4",
+      "start": 31.0,
+      "end": 33.5,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.06,
+      "zoom1": 1.1,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 450,
+          "bottom_y": 1060,
+          "height": 1020,
+          "night_tint": 0.96
+        },
+        {
+          "id": "shikha",
+          "x": 850,
+          "bottom_y": 1040,
+          "height": 990,
+          "mirror": true,
+          "rhubarb": "c8_s5_shikha",
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "c8_s5",
+      "start": 33.5,
+      "end": 37.5,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.12,
+      "zoom1": 1.16,
+      "characters": [
+        {
+          "id": "sukanya_human",
+          "x": 640,
+          "bottom_y": 1340,
+          "height": 1320,
+          "rhubarb": "c8_s6_sukanya",
+          "night_tint": 0.98
+        }
+      ]
+    },
+    {
+      "id": "c8_s6",
+      "start": 37.5,
+      "end": 41.5,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.06,
+      "zoom1": 1.1,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 450,
+          "bottom_y": 1060,
+          "height": 1020,
+          "rhubarb": "c8_s7_atul",
+          "night_tint": 0.96
+        },
+        {
+          "id": "shikha",
+          "x": 850,
+          "bottom_y": 1040,
+          "height": 990,
+          "mirror": true,
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "c8_s7",
+      "start": 41.5,
+      "end": 49.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.14,
+      "zoom1": 1.24,
+      "characters": [
+        {
+          "id": "sukanya_human",
+          "x": 640,
+          "bottom_y": 1380,
+          "height": 1360,
+          "rhubarb": "c8_s9_sukanya",
+          "night_tint": 0.98
+        }
+      ]
+    },
+    {
+      "id": "c8_s8",
+      "start": 49.0,
+      "end": 60.0,
+      "type": "scene",
+      "bg": "night_road_scroll",
+      "zoom0": 1.04,
+      "zoom1": 1.08,
+      "pan_x0": 0.0,
+      "pan_x1": 0.8,
+      "characters": [
+        {
+          "id": "sukanya_human",
+          "x": 880,
+          "x1": 980,
+          "bottom_y": 710,
+          "height": 580,
+          "walk_stride": true,
+          "night_tint": 0.96
+        },
+        {
+          "id": "atul",
+          "x": 460,
+          "x1": 560,
+          "bottom_y": 710,
+          "height": 600,
+          "mirror": true,
+          "walk_stride": true,
+          "night_tint": 0.95
+        },
+        {
+          "id": "shikha",
+          "x": 280,
+          "x1": 380,
+          "bottom_y": 705,
+          "height": 580,
+          "walk_stride": true,
+          "night_tint": 0.95
+        }
+      ]
+    }
+  ]
+}

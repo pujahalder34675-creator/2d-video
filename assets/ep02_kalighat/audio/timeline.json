@@ -1,0 +1,68 @@
+{
+  "total_duration": 82.116,
+  "shots": [
+    {
+      "id": "shot_01",
+      "start": 0.0,
+      "end": 8.486,
+      "dur": 8.486,
+      "rh_key": null
+    },
+    {
+      "id": "shot_02",
+      "start": 8.486,
+      "end": 15.527,
+      "dur": 7.041,
+      "rh_key": null
+    },
+    {
+      "id": "shot_03",
+      "start": 15.527,
+      "end": 25.187,
+      "dur": 9.66,
+      "rh_key": null
+    },
+    {
+      "id": "shot_04",
+      "start": 25.187,
+      "end": 33.595,
+      "dur": 8.408,
+      "rh_key": null
+    },
+    {
+      "id": "shot_05",
+      "start": 33.595,
+      "end": 39.595,
+      "dur": 6.001,
+      "rh_key": null
+    },
+    {
+      "id": "shot_06",
+      "start": 39.595,
+      "end": 45.364,
+      "dur": 5.768,
+      "rh_key": "shot6_vikram"
+    },
+    {
+      "id": "shot_07",
+      "start": 45.364,
+      "end": 70.137,
+      "dur": 24.774,
+      "rh_key": "shot7_kaka"
+    },
+    {
+      "id": "shot_08",
+      "start": 70.137,
+      "end": 75.152,
+      "dur": 5.015,
+      "rh_key": null
+    },
+    {
+      "id": "shot_09",
+      "start": 75.152,
+      "end": 82.116,
+      "dur": 6.964,
+      "rh_key": "shot9_vikram"
+    }
+  ]
+}

@@ -1,0 +1,2279 @@
+{
+  "episode_id": "ep03_kabristan_ka_terahwan_fatak",
+  "title_hi": "कब्रिस्तान का तेरहवां फाटक",
+  "title_en": "Kabristan Ka Terahwan Fatak (The Thirteenth Gate of the Graveyard)",
+  "fps": 24,
+  "internal_fps": 8,
+  "width": 1920,
+  "height": 1080,
+  "metadata": {
+    "language": "hi-IN",
+    "genre": "2D Hindi Folklore Horror",
+    "acts": 4,
+    "license": "MIT"
+  },
+  "shots": [
+    {
+      "shot_id": "ep03_s01",
+      "act": 1,
+      "set_id": "forest_road",
+      "speaker": "narrator",
+      "text": "अमावस की वह रात इतनी काली थी कि आसमान में एक तारा भी दिखाई नहीं दे रहा था। घड़ी में ठीक बारह बजकर तेरह मिनट हुए थे और काला पहाड़ के घने जंगल में भयानक तूफान टूट पड़ा था। तेज आंधी में पुराने बरगद के पेड़ ऐसे झुक रहे थे जैसे किसी अनहोनी की चेतावनी दे रहे हों।",
+      "voice_fx": "narrator",
+      "ambience": "forest_wind",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [],
+      "props": [
+        {
+          "prop_id": "pickup_truck",
+          "x": 340,
+          "y": 875,
+          "scale": 0.96,
+          "facing": 1,
+          "z_index": 12,
+          "motion": "drive_right",
+          "speed_px": 75
+        }
+      ],
+      "lights": [
+        {
+          "type": "headlights",
+          "x": 0,
+          "y": 0,
+          "radius": 820,
+          "intensity": 1.15,
+          "color": [
+            255,
+            240,
+            185
+          ],
+          "attach_prop": "pickup_truck"
+        },
+        {
+          "type": "moonlight",
+          "x": 960,
+          "y": 140,
+          "radius": 680,
+          "intensity": 0.42,
+          "color": [
+            145,
+            182,
+            235
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "truck_drive",
+          "offset_sec": 0.2,
+          "volume": 0.85
+        }
+      ],
+      "camera": {
+        "preset": "wide"
+      },
+      "fog_density": 0.58,
+      "night_strength": 0.48,
+      "wind_strength": 1.9
+    },
+    {
+      "shot_id": "ep03_s02",
+      "act": 1,
+      "set_id": "forest_road",
+      "speaker": "raju",
+      "text": "मालिक, यह तूफान बहुत खतरनाक होता जा रहा है! आगे की सड़क बिल्कुल दिखाई नहीं दे रही और पेड़ की टहनियां गाड़ी के शीशे से टकरा रही हैं। मेरी बात मानिए, हम गाड़ी यहीं मोड़कर वापस कस्बे लौट चलते हैं, आज अमावस की रात है!",
+      "voice_fx": "clean",
+      "ambience": "forest_wind",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 660,
+          "y": 980,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1180,
+          "y": 980,
+          "facing": -1,
+          "expression": "angry",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "medium"
+      },
+      "fog_density": 0.52,
+      "night_strength": 0.45,
+      "wind_strength": 1.8
+    },
+    {
+      "shot_id": "ep03_s03",
+      "act": 1,
+      "set_id": "forest_road",
+      "speaker": "ram_bharose",
+      "text": "चुप कर डरपोक कहीं के! तीन घंटे की कमाई छोड़कर आधी सड़क से वापस लौट जाऊं? यह सब हवा और बारिश है, कोई भूत प्रेत नहीं। एक्सीलरेटर दबा और सीधा जंगल पार कर, हमें पौने दो बजे से पहले माल पहुंचाना है।",
+      "voice_fx": "clean",
+      "ambience": "forest_wind",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 660,
+          "y": 980,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1180,
+          "y": 980,
+          "facing": -1,
+          "expression": "angry",
+          "hand_pose": "point",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "closeup_char:ram_bharose"
+      },
+      "fog_density": 0.48,
+      "night_strength": 0.42,
+      "wind_strength": 1.8
+    },
+    {
+      "shot_id": "ep03_s04",
+      "act": 1,
+      "set_id": "graveyard_gate_night",
+      "speaker": "narrator",
+      "text": "राजू ने जैसे ही गाड़ी की रफ्तार बढ़ाई, अचानक आसमान में तेज नीली बिजली कौंधी। ठीक उसी पल पिकअप का इंजन भयानक घरघराहट के साथ बंद हो गया और दोनों हेडलाइट्स झपक कर बुझ गईं। गाड़ी एक पुराने जंग लगे लोहे के फाटक के ठीक सामने आकर थम गई।",
+      "voice_fx": "narrator",
+      "ambience": "forest_wind",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": true,
+      "characters": [],
+      "props": [
+        {
+          "prop_id": "pickup_truck",
+          "x": 1880,
+          "y": 880,
+          "scale": 0.88,
+          "facing": -1,
+          "z_index": 12,
+          "motion": "drive_and_stall",
+          "speed_px": 125
+        }
+      ],
+      "lights": [
+        {
+          "type": "headlights",
+          "x": 0,
+          "y": 0,
+          "radius": 780,
+          "intensity": 1.2,
+          "color": [
+            255,
+            240,
+            185
+          ],
+          "attach_prop": "pickup_truck"
+        },
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.48,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 3.5,
+          "volume": 0.95
+        }
+      ],
+      "camera": {
+        "preset": "wide",
+        "shake_at": 3.5,
+        "shake_intensity": 24.0,
+        "shake_duration": 0.7
+      },
+      "fog_density": 0.55,
+      "night_strength": 0.44,
+      "wind_strength": 1.9
+    },
+    {
+      "shot_id": "ep03_s05",
+      "act": 1,
+      "set_id": "graveyard_gate_night",
+      "speaker": "raju",
+      "text": "हे भगवान! मालिक, मैंने चार बार चाबी घुमा दी लेकिन इंजन जरा भी नहीं हिल रहा। और बाहर देखिए... हम किस जगह आकर फंस गए हैं? इस टूटे हुए पत्थर पर कब्रिस्तान का तेरहवां फाटक लिखा हुआ है! मेरे रोंगटे खड़े हो रहे हैं मालिक।",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 680,
+          "y": 985,
+          "facing": 1,
+          "expression": "shocked",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1180,
+          "y": 985,
+          "facing": -1,
+          "expression": "neutral",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "closeup_char:raju"
+      },
+      "fog_density": 0.5,
+      "night_strength": 0.42,
+      "wind_strength": 1.7
+    },
+    {
+      "shot_id": "ep03_s06",
+      "act": 1,
+      "set_id": "graveyard_gate_night",
+      "speaker": "ram_bharose",
+      "text": "बकवास बंद कर राजू! जरूर बारिश का पानी इंजन के तारों में घुस गया होगा। तू यहीं गाड़ी के पास टॉर्च लेकर खड़ा रह, मैं बाहर उतरकर देखता हूं कि आसपास कोई चौकीदार या मदद मिलती है या नहीं। कब्रिस्तान से डरने की कोई जरूरत नहीं।",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 680,
+          "y": 985,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1180,
+          "y": 985,
+          "facing": -1,
+          "expression": "angry",
+          "hand_pose": "point",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "medium"
+      },
+      "fog_density": 0.48,
+      "night_strength": 0.42,
+      "wind_strength": 1.7
+    },
+    {
+      "shot_id": "ep03_s07",
+      "act": 2,
+      "set_id": "graveyard_gate_night",
+      "speaker": "narrator",
+      "text": "तभी तेज बारिश और कोहरे के बीच से किसी बूढ़े आदमी के भारी कदमों की आवाज आई। खाकी कोट और मफलर लपेटे चौकीदार रघुनाथ कांपते हुए कब्रिस्तान के फाटक के बाहर आ खड़ा हुआ। उसकी आंखें खौफ से फटी हुई थीं।",
+      "voice_fx": "narrator",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raghunath",
+          "x": 360,
+          "y": 985,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 1.0,
+          "walk_dx": 260
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1220,
+          "y": 985,
+          "facing": -1,
+          "expression": "shocked",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "footsteps_gravel",
+          "offset_sec": 0.8,
+          "volume": 0.9
+        }
+      ],
+      "camera": {
+        "preset": "wide"
+      },
+      "fog_density": 0.54,
+      "night_strength": 0.44,
+      "wind_strength": 1.8
+    },
+    {
+      "shot_id": "ep03_s08",
+      "act": 2,
+      "set_id": "graveyard_gate_night",
+      "speaker": "raghunath",
+      "text": "अरे रुक जाओ! इस जंग लगे तेरहवें फाटक के अंदर एक कदम भी मत रखना! क्या तुम दोनों की मौत तुम्हें खींचकर यहां ले आई है? आज अमावस की रात है और तुम्हारी गाड़ी ठीक शापित खंभे के सामने बंद हुई है!",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raghunath",
+          "x": 620,
+          "y": 985,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "point",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1180,
+          "y": 985,
+          "facing": -1,
+          "expression": "shocked",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "raju",
+          "x": 1420,
+          "y": 985,
+          "facing": -1,
+          "expression": "scared",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 1.2,
+          "volume": 0.85
+        }
+      ],
+      "camera": {
+        "preset": "closeup_char:raghunath",
+        "shake_at": 1.2,
+        "shake_intensity": 24.0,
+        "shake_duration": 0.7
+      },
+      "fog_density": 0.5,
+      "night_strength": 0.44,
+      "wind_strength": 1.7
+    },
+    {
+      "shot_id": "ep03_s09",
+      "act": 2,
+      "set_id": "graveyard_gate_night",
+      "speaker": "ram_bharose",
+      "text": "अरे बूढ़े बाबा, इतना चिल्ला क्यों रहे हो? हमारी पिकअप का इंजन बारिश में बंद हो गया है। हमें तो बस थोड़ा सा डीजल या किसी मैकेनिक का पता चाहिए। भूत प्रेत की कहानियां सुनाकर मेरा वक्त खराब मत करो।",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raghunath",
+          "x": 620,
+          "y": 985,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1160,
+          "y": 985,
+          "facing": -1,
+          "expression": "angry",
+          "hand_pose": "point",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "closeup_char:ram_bharose"
+      },
+      "fog_density": 0.46,
+      "night_strength": 0.42,
+      "wind_strength": 1.6
+    },
+    {
+      "shot_id": "ep03_s10",
+      "act": 2,
+      "set_id": "graveyard_gate_night",
+      "speaker": "raghunath",
+      "text": "मेरी बात ध्यान से सुनो बेटा! पैंतीस साल पहले इसी कब्रिस्तान के भीतर एक लालची तांत्रिक ने सात बेगुनाह मुसाफिरों की बलि दी थी। तब से हर अमावस के तूफान में उसका काला साया इस तेरहवें फाटक के बाहर शिकार का इंतजार करता है।",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raghunath",
+          "x": 640,
+          "y": 985,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "point",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "raju",
+          "x": 1220,
+          "y": 985,
+          "facing": -1,
+          "expression": "shocked",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "medium"
+      },
+      "fog_density": 0.54,
+      "night_strength": 0.46,
+      "wind_strength": 1.8
+    },
+    {
+      "shot_id": "ep03_s11",
+      "act": 2,
+      "set_id": "graveyard_gate_night",
+      "speaker": "raju",
+      "text": "मालिक, सुन रहे हैं बाबा क्या कह रहे हैं? सात मुसाफिरों की बलि! और हमारी गाड़ी ठीक इसी फाटक के सामने क्यों बंद हुई? प्लीज मालिक, हम यहीं सड़क पर खड़े रहते हैं, उस अंधेरे फाटक के अंदर बिल्कुल मत जाइए!",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": true,
+      "characters": [
+        {
+          "char_id": "raghunath",
+          "x": 580,
+          "y": 985,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1040,
+          "y": 985,
+          "facing": -1,
+          "expression": "angry",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "raju",
+          "x": 1360,
+          "y": 985,
+          "facing": -1,
+          "expression": "scared",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "closeup_char:raju"
+      },
+      "fog_density": 0.5,
+      "night_strength": 0.44,
+      "wind_strength": 1.7
+    },
+    {
+      "shot_id": "ep03_s12",
+      "act": 2,
+      "set_id": "graveyard_gate_night",
+      "speaker": "raghunath",
+      "text": "एक आखिरी बात गांठ बांध लो! अगर अंदर से कोई तुम्हारा नाम लेकर तीन बार पुकारे, तो गलती से भी पीछे मुड़कर जवाब मत देना। जिसने तीसरी आवाज पर मुड़कर देखा, उसकी रूह हमेशा के लिए इसी कब्रिस्तान में कैद हो जाती है।",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raghunath",
+          "x": 640,
+          "y": 985,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "point",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "raju",
+          "x": 1220,
+          "y": 985,
+          "facing": -1,
+          "expression": "shocked",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 8.0,
+          "volume": 0.9
+        }
+      ],
+      "camera": {
+        "preset": "closeup_char:raghunath",
+        "shake_at": 8.0,
+        "shake_intensity": 24.0,
+        "shake_duration": 0.7
+      },
+      "fog_density": 0.56,
+      "night_strength": 0.46,
+      "wind_strength": 1.8
+    },
+    {
+      "shot_id": "ep03_s13",
+      "act": 2,
+      "set_id": "graveyard_gate_night",
+      "speaker": "ram_bharose",
+      "text": "मैं इन पुरानी अंधविश्वासी बातों पर यकीन नहीं करता। अंदर उस पुराने खंडहर में दीया जल रहा है, जरूर वहां कोई आदमी रहता होगा। राजू, टॉर्च जला और मेरे पीछे आ, हम पांच मिनट में मदद लेकर लौट आएंगे।",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "ram_bharose",
+          "x": 980,
+          "y": 985,
+          "facing": 1,
+          "expression": "angry",
+          "hand_pose": "point",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.8,
+          "walk_dx": 140
+        },
+        {
+          "char_id": "raju",
+          "x": 660,
+          "y": 985,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "wide"
+      },
+      "fog_density": 0.5,
+      "night_strength": 0.44,
+      "wind_strength": 1.6
+    },
+    {
+      "shot_id": "ep03_s14",
+      "act": 2,
+      "set_id": "graveyard_gate_night",
+      "speaker": "narrator",
+      "text": "राम भरोसे ने जैसे ही जंग लगे लोहे के फाटक को धक्का दिया, फाटक किसी चीख की तरह चरमरा उठा। पीछे मुड़कर देखने पर बूढ़ा चौकीदार रघुनाथ कोहरे के बीच से अचानक गायब हो चुका था। अब दोनों शापित कब्रिस्तान के भीतर फंस चुके थे।",
+      "voice_fx": "narrator",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 760,
+          "y": 985,
+          "facing": -1,
+          "expression": "shocked",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1120,
+          "y": 985,
+          "facing": 1,
+          "expression": "neutral",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "gate_creak",
+          "offset_sec": 0.5,
+          "volume": 0.95
+        },
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 9.0,
+          "volume": 0.8
+        }
+      ],
+      "camera": {
+        "preset": "wide"
+      },
+      "fog_density": 0.58,
+      "night_strength": 0.46,
+      "wind_strength": 1.8
+    },
+    {
+      "shot_id": "ep03_s15",
+      "act": 3,
+      "set_id": "cursed_crypt_interior",
+      "speaker": "narrator",
+      "text": "कब्रिस्तान के बीचोंबीच बने उस पुराने पत्थर के तहखाने में हवा बर्फ जैसी ठंडी थी। दीवारों पर जमी काई और मकड़ी के जालों के बीच एक अकेला मिट्टी का दीया बिना हवा के ही कांप रहा था। अचानक पीछे से लोहे का भारी फाटक धमाके के साथ बंद हो गया।",
+      "voice_fx": "narrator",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 520,
+          "y": 985,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.9,
+          "walk_dx": 180
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 960,
+          "y": 985,
+          "facing": 1,
+          "expression": "shocked",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 360,
+          "y": 540,
+          "radius": 520,
+          "intensity": 0.8,
+          "color": [
+            255,
+            178,
+            86
+          ],
+          "flicker": 0.85
+        },
+        {
+          "type": "moonlight",
+          "x": 1620,
+          "y": 200,
+          "radius": 620,
+          "intensity": 0.48,
+          "color": [
+            135,
+            185,
+            238
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "sack_thud",
+          "offset_sec": 12.0,
+          "volume": 0.95
+        }
+      ],
+      "camera": {
+        "preset": "wide",
+        "shake_at": 12.0,
+        "shake_intensity": 24.0,
+        "shake_duration": 0.7
+      },
+      "fog_density": 0.42,
+      "night_strength": 0.44,
+      "wind_strength": 0.6
+    },
+    {
+      "shot_id": "ep03_s16",
+      "act": 3,
+      "set_id": "cursed_crypt_interior",
+      "speaker": "raju",
+      "text": "मालिक! दरवाजा अपने आप बंद हो गया! और मेरी टॉर्च की रोशनी भी झपक रही है! यहां कोई जिंदा इंसान नहीं रहता मालिक, यह किसी तांत्रिक की पुरानी कोठरी है। चलिए वापस भागते हैं!",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 700,
+          "y": 985,
+          "facing": 1,
+          "expression": "shocked",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1120,
+          "y": 985,
+          "facing": -1,
+          "expression": "scared",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 360,
+          "y": 540,
+          "radius": 520,
+          "intensity": 0.8,
+          "color": [
+            255,
+            178,
+            86
+          ],
+          "flicker": 0.85
+        },
+        {
+          "type": "moonlight",
+          "x": 1620,
+          "y": 200,
+          "radius": 620,
+          "intensity": 0.48,
+          "color": [
+            135,
+            185,
+            238
+          ]
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "closeup_char:raju"
+      },
+      "fog_density": 0.44,
+      "night_strength": 0.46,
+      "wind_strength": 0.5
+    },
+    {
+      "shot_id": "ep03_s17",
+      "act": 3,
+      "set_id": "cursed_crypt_interior",
+      "speaker": "ghost_seth",
+      "text": "राम भरोसे... मेरे मेहमान बनकर आए हो और बिना मिले ही लौट जाओगे? पहली आवाज दे रहा हूं... राम भरोसे, जरा मेरी तरफ तो देखो। पैंतीस साल से इस अंधेरे में तुम्हारा इंतजार था।",
+      "voice_fx": "ghost",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 640,
+          "y": 985,
+          "facing": 1,
+          "expression": "shocked",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1040,
+          "y": 985,
+          "facing": -1,
+          "expression": "shocked",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 360,
+          "y": 540,
+          "radius": 520,
+          "intensity": 0.8,
+          "color": [
+            255,
+            178,
+            86
+          ],
+          "flicker": 0.85
+        },
+        {
+          "type": "moonlight",
+          "x": 1620,
+          "y": 200,
+          "radius": 620,
+          "intensity": 0.48,
+          "color": [
+            135,
+            185,
+            238
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 0.5,
+          "volume": 0.85
+        }
+      ],
+      "camera": {
+        "preset": "medium"
+      },
+      "fog_density": 0.48,
+      "night_strength": 0.5,
+      "wind_strength": 0.6
+    },
+    {
+      "shot_id": "ep03_s18",
+      "act": 3,
+      "set_id": "cursed_crypt_interior",
+      "speaker": "ram_bharose",
+      "text": "यह... यह आवाज कहां से आ रही है? मेरा नाम इसे कैसे पता चला? राजू, टॉर्च उधर घुमा! कौन है वहां अंधेरे कोने में? सामने आ, छिपकर डराने की कोशिश मत कर!",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 660,
+          "y": 985,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1120,
+          "y": 985,
+          "facing": -1,
+          "expression": "scared",
+          "hand_pose": "point",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 360,
+          "y": 540,
+          "radius": 520,
+          "intensity": 0.8,
+          "color": [
+            255,
+            178,
+            86
+          ],
+          "flicker": 0.85
+        },
+        {
+          "type": "moonlight",
+          "x": 1620,
+          "y": 200,
+          "radius": 620,
+          "intensity": 0.48,
+          "color": [
+            135,
+            185,
+            238
+          ]
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "closeup_char:ram_bharose"
+      },
+      "fog_density": 0.46,
+      "night_strength": 0.48,
+      "wind_strength": 0.5
+    },
+    {
+      "shot_id": "ep03_s19",
+      "act": 3,
+      "set_id": "cursed_crypt_interior",
+      "speaker": "ghost_seth",
+      "text": "राम भरोसे... यह दूसरी आवाज है। तुम्हारी सांसें तेज हो रही हैं और तुम्हारा खून ठंडा पड़ रहा है। उस बूढ़े चौकीदार ने तुम्हें मना किया था न? फिर भी लालच में तुम तेरहवां फाटक पार कर आए।",
+      "voice_fx": "ghost",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 620,
+          "y": 985,
+          "facing": 1,
+          "expression": "shocked",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ghost_seth",
+          "x": 1280,
+          "y": 965,
+          "facing": -1,
+          "expression": "neutral",
+          "hand_pose": "point",
+          "scale": 1.02,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 360,
+          "y": 540,
+          "radius": 520,
+          "intensity": 0.8,
+          "color": [
+            255,
+            178,
+            86
+          ],
+          "flicker": 0.85
+        },
+        {
+          "type": "moonlight",
+          "x": 1620,
+          "y": 200,
+          "radius": 620,
+          "intensity": 0.48,
+          "color": [
+            135,
+            185,
+            238
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 1.0,
+          "volume": 0.9
+        }
+      ],
+      "camera": {
+        "preset": "wide",
+        "shake_at": 1.0,
+        "shake_intensity": 24.0,
+        "shake_duration": 0.7
+      },
+      "fog_density": 0.54,
+      "night_strength": 0.52,
+      "wind_strength": 0.7
+    },
+    {
+      "shot_id": "ep03_s20",
+      "act": 3,
+      "set_id": "cursed_crypt_interior",
+      "speaker": "raju",
+      "text": "मालिक, पीछे मत मुड़िएगा! बाबा ने कहा था तीसरी आवाज पर पीछे मुड़कर मत देखना! आंखें बंद कर लीजिए और मेरा हाथ कसकर पकड़िए, हम सीधे बाहर फाटक की तरफ दौड़ेंगे!",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 680,
+          "y": 985,
+          "facing": 1,
+          "expression": "shocked",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1040,
+          "y": 985,
+          "facing": -1,
+          "expression": "shocked",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 360,
+          "y": 540,
+          "radius": 520,
+          "intensity": 0.8,
+          "color": [
+            255,
+            178,
+            86
+          ],
+          "flicker": 0.85
+        },
+        {
+          "type": "moonlight",
+          "x": 1620,
+          "y": 200,
+          "radius": 620,
+          "intensity": 0.48,
+          "color": [
+            135,
+            185,
+            238
+          ]
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "closeup_char:raju"
+      },
+      "fog_density": 0.48,
+      "night_strength": 0.48,
+      "wind_strength": 0.6
+    },
+    {
+      "shot_id": "ep03_s21",
+      "act": 3,
+      "set_id": "cursed_crypt_interior",
+      "speaker": "ghost_seth",
+      "text": "राम भरोसे... तीसरी और आखिरी आवाज! अब तुम दोनों यहां से बाहर नहीं जा सकते। सात कब्रें भर चुकी हैं, और आठवीं कब्र आज तुम्हारे नाम से खुदी हुई है! पीछे मुड़ो राम भरोसे!",
+      "voice_fx": "ghost",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 560,
+          "y": 985,
+          "facing": 1,
+          "expression": "shocked",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ghost_seth",
+          "x": 1180,
+          "y": 960,
+          "facing": -1,
+          "expression": "neutral",
+          "hand_pose": "point",
+          "scale": 1.05,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 360,
+          "y": 540,
+          "radius": 520,
+          "intensity": 0.8,
+          "color": [
+            255,
+            178,
+            86
+          ],
+          "flicker": 0.85
+        },
+        {
+          "type": "moonlight",
+          "x": 1620,
+          "y": 200,
+          "radius": 620,
+          "intensity": 0.48,
+          "color": [
+            135,
+            185,
+            238
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 0.4,
+          "volume": 1.0
+        }
+      ],
+      "camera": {
+        "preset": "closeup_char:ghost_seth",
+        "shake_at": 0.4,
+        "shake_intensity": 24.0,
+        "shake_duration": 0.7
+      },
+      "fog_density": 0.56,
+      "night_strength": 0.54,
+      "wind_strength": 0.8
+    },
+    {
+      "shot_id": "ep03_s22",
+      "act": 3,
+      "set_id": "haveli_veranda",
+      "speaker": "narrator",
+      "text": "तीसरी आवाज गूंजते ही कोठरी का अकेला दीया बुझ गया और तेज बिजली की चमक में ठीक उनके सामने बैंगनी कुर्ते और मफलर वाला वह सफेद भयानक प्रेत हवा में तैरता हुआ प्रकट हो गया। उसकी खोखली काली आंखों से धुआं निकल रहा था।",
+      "voice_fx": "narrator",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 540,
+          "y": 985,
+          "facing": 1,
+          "expression": "shocked",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 820,
+          "y": 985,
+          "facing": 1,
+          "expression": "shocked",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "ghost_seth",
+          "x": 1300,
+          "y": 945,
+          "facing": -1,
+          "expression": "neutral",
+          "hand_pose": "point",
+          "scale": 1.06,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 360,
+          "y": 540,
+          "radius": 520,
+          "intensity": 0.8,
+          "color": [
+            255,
+            178,
+            86
+          ],
+          "flicker": 0.85
+        },
+        {
+          "type": "moonlight",
+          "x": 1620,
+          "y": 200,
+          "radius": 620,
+          "intensity": 0.48,
+          "color": [
+            135,
+            185,
+            238
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 4.0,
+          "volume": 1.0
+        }
+      ],
+      "camera": {
+        "preset": "wide",
+        "shake_at": 4.0,
+        "shake_intensity": 24.0,
+        "shake_duration": 0.7
+      },
+      "fog_density": 0.62,
+      "night_strength": 0.56,
+      "wind_strength": 1.5
+    },
+    {
+      "shot_id": "ep03_s23",
+      "act": 4,
+      "set_id": "haveli_veranda",
+      "speaker": "ram_bharose",
+      "text": "बचाओ! बचाओ राजू! इसके पैर जमीन पर नहीं हैं! यह कोई जिंदा इंसान नहीं है, यह वही शापित प्रेत है! भाग राजू, गाड़ी की तरफ भाग, मुझे यहां से जिंदा निकाल!",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "ram_bharose",
+          "x": 960,
+          "y": 985,
+          "facing": -1,
+          "expression": "shocked",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 1.4,
+          "walk_dx": -260
+        },
+        {
+          "char_id": "ghost_seth",
+          "x": 1340,
+          "y": 950,
+          "facing": -1,
+          "expression": "neutral",
+          "hand_pose": "point",
+          "scale": 1.04,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "footsteps_gravel",
+          "offset_sec": 0.3,
+          "volume": 0.95
+        }
+      ],
+      "camera": {
+        "preset": "medium"
+      },
+      "fog_density": 0.58,
+      "night_strength": 0.52,
+      "wind_strength": 1.6
+    },
+    {
+      "shot_id": "ep03_s24",
+      "act": 4,
+      "set_id": "graveyard_gate_night",
+      "speaker": "narrator",
+      "text": "राजू ने अपनी पूरी ताकत लगाकर राम भरोसे का हाथ खींचा और दोनों तूफानी बारिश में कीचड़ से फिसलते हुए जंग लगे तेरहवें फाटक से बाहर भागे। पीछे से प्रेत की भयानक हंसी बिजली की गड़गड़ाहट के साथ पूरे जंगल में गूंज रही थी।",
+      "voice_fx": "narrator",
+      "ambience": "forest_wind",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "raju",
+          "x": 960,
+          "y": 985,
+          "facing": -1,
+          "expression": "shocked",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 1.4,
+          "walk_dx": -280
+        },
+        {
+          "char_id": "ram_bharose",
+          "x": 1220,
+          "y": 985,
+          "facing": -1,
+          "expression": "shocked",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 1.4,
+          "walk_dx": -280
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "footsteps_gravel",
+          "offset_sec": 0.4,
+          "volume": 0.95
+        },
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 6.5,
+          "volume": 0.9
+        }
+      ],
+      "camera": {
+        "preset": "wide"
+      },
+      "fog_density": 0.62,
+      "night_strength": 0.48,
+      "wind_strength": 2.0
+    },
+    {
+      "shot_id": "ep03_s25",
+      "act": 4,
+      "set_id": "forest_road",
+      "speaker": "raju",
+      "text": "मालिक, जल्दी गाड़ी के अंदर बैठिए! हे बजरंगबली, बस एक बार यह इंजन स्टार्ट हो जाए! हां... हां, इंजन चल पड़ा! अब मैं पीछे मुड़कर बिल्कुल नहीं देखूंगा, सीधा कस्बे की तरफ भगाता हूं!",
+      "voice_fx": "clean",
+      "ambience": "forest_wind",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": true,
+      "characters": [],
+      "props": [
+        {
+          "prop_id": "pickup_truck",
+          "x": 360,
+          "y": 875,
+          "scale": 0.94,
+          "facing": 1,
+          "z_index": 12,
+          "motion": "start_and_speed_away",
+          "speed_px": 115
+        }
+      ],
+      "lights": [
+        {
+          "type": "headlights",
+          "x": 0,
+          "y": 0,
+          "radius": 820,
+          "intensity": 1.2,
+          "color": [
+            255,
+            240,
+            185
+          ],
+          "attach_prop": "pickup_truck"
+        },
+        {
+          "type": "moonlight",
+          "x": 960,
+          "y": 140,
+          "radius": 680,
+          "intensity": 0.42,
+          "color": [
+            145,
+            182,
+            235
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "truck_drive",
+          "offset_sec": 1.2,
+          "volume": 0.95
+        }
+      ],
+      "camera": {
+        "preset": "wide"
+      },
+      "fog_density": 0.6,
+      "night_strength": 0.48,
+      "wind_strength": 2.0
+    },
+    {
+      "shot_id": "ep03_s26",
+      "act": 4,
+      "set_id": "forest_road",
+      "speaker": "narrator",
+      "text": "सफेद पिकअप कीचड़ उड़ाती हुई भयानक तूफान के बीच से पूरी रफ्तार में निकल भागी। तेज बारिश और झुकते हुए पेड़ों को चीरती हुई गाड़ी जब कस्बे की सीमा पर पहुंची, तब दोनों की जान में जान आई। लेकिन खौफ अभी खत्म नहीं हुआ था।",
+      "voice_fx": "narrator",
+      "ambience": "forest_wind",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [],
+      "props": [
+        {
+          "prop_id": "pickup_truck",
+          "x": 380,
+          "y": 875,
+          "scale": 0.96,
+          "facing": 1,
+          "z_index": 12,
+          "motion": "drive_right",
+          "speed_px": 155
+        }
+      ],
+      "lights": [
+        {
+          "type": "headlights",
+          "x": 0,
+          "y": 0,
+          "radius": 820,
+          "intensity": 1.15,
+          "color": [
+            255,
+            240,
+            185
+          ],
+          "attach_prop": "pickup_truck"
+        },
+        {
+          "type": "moonlight",
+          "x": 960,
+          "y": 140,
+          "radius": 680,
+          "intensity": 0.42,
+          "color": [
+            145,
+            182,
+            235
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "truck_drive",
+          "offset_sec": 0.2,
+          "volume": 0.85
+        }
+      ],
+      "camera": {
+        "preset": "wide"
+      },
+      "fog_density": 0.56,
+      "night_strength": 0.46,
+      "wind_strength": 1.9
+    },
+    {
+      "shot_id": "ep03_s27",
+      "act": 4,
+      "set_id": "kirana_store_interior",
+      "speaker": "ram_bharose",
+      "text": "शुक्र है भगवान का हम जिंदा बचकर अपनी दुकान पहुंच गए। अगर आज वह बूढ़ा चौकीदार रघुनाथ हमें तीसरी आवाज वाली बात न बताता, तो हम दोनों वहीं मारे जाते। अरे राजू, यह काउंटर पर लाल लिफाफा किसने रखा है?",
+      "voice_fx": "clean",
+      "ambience": "kirana_night",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "ram_bharose",
+          "x": 780,
+          "y": 1020,
+          "facing": 1,
+          "expression": "scared",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "raju",
+          "x": 1140,
+          "y": 1020,
+          "facing": -1,
+          "expression": "scared",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [
+        {
+          "prop_id": "red_envelope",
+          "x": 960,
+          "y": 710,
+          "scale": 0.85,
+          "z_index": 26
+        }
+      ],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 960,
+          "y": 190,
+          "radius": 580,
+          "intensity": 0.85,
+          "color": [
+            255,
+            200,
+            118
+          ],
+          "flicker": 0.75
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "medium"
+      },
+      "fog_density": 0.22,
+      "night_strength": 0.38,
+      "wind_strength": 0.5
+    },
+    {
+      "shot_id": "ep03_s28",
+      "act": 4,
+      "set_id": "kirana_store_interior",
+      "speaker": "raju",
+      "text": "मालिक, यह लाल लिफाफा तो गाड़ी की सीट पर पड़ा मिला था, जहां हम फाटक के बाहर खड़े थे। मैं टॉर्च की रोशनी में इसे खोलकर पढ़ता हूं... हे भगवान, मालिक! यह सुनकर आपके होश उड़ जाएंगे!",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "ram_bharose",
+          "x": 780,
+          "y": 1020,
+          "facing": 1,
+          "expression": "shocked",
+          "hand_pose": "open",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        },
+        {
+          "char_id": "raju",
+          "x": 1120,
+          "y": 1020,
+          "facing": -1,
+          "expression": "shocked",
+          "hand_pose": "hold_torch",
+          "scale": 0.98,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 960,
+          "y": 190,
+          "radius": 580,
+          "intensity": 0.85,
+          "color": [
+            255,
+            200,
+            118
+          ],
+          "flicker": 0.75
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "paper_rustle",
+          "offset_sec": 2.0,
+          "volume": 0.9
+        }
+      ],
+      "camera": {
+        "preset": "closeup_char:raju"
+      },
+      "fog_density": 0.24,
+      "night_strength": 0.42,
+      "wind_strength": 0.5
+    },
+    {
+      "shot_id": "ep03_s29",
+      "act": 4,
+      "set_id": "kirana_store_interior",
+      "speaker": "raghunath",
+      "text": "बेटा राजू, मैं वही चौकीदार रघुनाथ हूं। पैंतीस साल पहले उस तांत्रिक ने जिस पहली आत्मा को तेरहवें फाटक पर मारा था, वह मैं ही था। तब से मेरी भटकती आत्मा हर अमावस की रात मुसाफिरों को बचाती आ रही है। आज तुम दोनों बच गए, लेकिन कभी उस रास्ते पर वापस मत आना।",
+      "voice_fx": "ghost",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [],
+      "props": [
+        {
+          "prop_id": "red_envelope",
+          "x": 960,
+          "y": 530,
+          "scale": 1.0,
+          "z_index": 26,
+          "card_mode": true,
+          "card_text": "बेटा राजू,\nपैंतीस साल पहले तेरहवें फाटक पर मारा जाने वाला पहला मुसाफिर मैं ही था।\nमेरी आत्मा आज भी लोगों को बचाती है। कभी वापस मत आना।\n— चौकीदार रघुनाथ"
+        }
+      ],
+      "lights": [
+        {
+          "type": "torch_sweep",
+          "x": 960,
+          "y": 540,
+          "radius": 480,
+          "intensity": 1.15,
+          "color": [
+            255,
+            238,
+            188
+          ],
+          "sweep_range_px": 360
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 6.0,
+          "volume": 0.95
+        }
+      ],
+      "camera": {
+        "preset": "wide",
+        "shake_at": 6.0,
+        "shake_intensity": 24.0,
+        "shake_duration": 0.7
+      },
+      "fog_density": 0.26,
+      "night_strength": 0.46,
+      "wind_strength": 0.5
+    },
+    {
+      "shot_id": "ep03_s30",
+      "act": 4,
+      "set_id": "graveyard_gate_night",
+      "speaker": "narrator",
+      "text": "चिट्ठी खत्म होते ही दुकान का बल्ब अचानक बुझ गया और बाहर खिड़की के शीशे पर किसी के ठंडे हाथों की तीन धीमी थाप सुनाई दी। तो दोस्तों, अगर कभी अमावस के तूफान में तुम्हारी गाड़ी किसी सुनसान कब्रिस्तान के बाहर बंद हो जाए, तो तीसरी आवाज पर कभी पीछे मुड़कर मत देखना। शुभ रात्रि।",
+      "voice_fx": "narrator",
+      "ambience": "haveli_dread",
+      "pause_before": 0.3,
+      "pause_after": 0.45,
+      "smoke_test": false,
+      "characters": [
+        {
+          "char_id": "ghost_seth",
+          "x": 960,
+          "y": 965,
+          "facing": -1,
+          "expression": "neutral",
+          "hand_pose": "point",
+          "scale": 0.96,
+          "z_index": 10,
+          "walk": 0.0,
+          "walk_dx": 0.0
+        }
+      ],
+      "props": [],
+      "lights": [
+        {
+          "type": "moonlight",
+          "x": 1400,
+          "y": 160,
+          "radius": 780,
+          "intensity": 0.5,
+          "color": [
+            150,
+            192,
+            240
+          ]
+        },
+        {
+          "type": "bulb_flicker",
+          "x": 720,
+          "y": 720,
+          "radius": 440,
+          "intensity": 0.72,
+          "color": [
+            255,
+            198,
+            112
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "door_knock",
+          "offset_sec": 4.0,
+          "volume": 0.95
+        },
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 24.0,
+          "volume": 0.95
+        }
+      ],
+      "camera": {
+        "preset": "wide"
+      },
+      "fog_density": 0.64,
+      "night_strength": 0.52,
+      "wind_strength": 1.9
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "char_id": "ram_bharose",
+  "style": "painted",
+  "base_scale": 1.0,
+  "joints": {
+    "hip_center": [
+      0,
+      -322
+    ],
+    "hip_far": [
+      -20,
+      -312
+    ],
+    "hip_near": [
+      16,
+      -312
+    ],
+    "shoulder_far": [
+      -38,
+      -482
+    ],
+    "shoulder_near": [
+      38,
+      -482
+    ],
+    "neck": [
+      2,
+      -508
+    ]
+  },
+  "lengths": {
+    "thigh": 150,
+    "shin": 152,
+    "upper_arm": 124,
+    "forearm": 116
+  },
+  "pivots": {
+    "torso": [
+      105,
+      222
+    ],
+    "pelvis": [
+      97,
+      36
+    ],
+    "head": [
+      92,
+      206
+    ],
+    "upper_arm_far": [
+      39,
+      18
+    ],
+    "forearm_far": [
+      33,
+      16
+    ],
+    "upper_arm_near": [
+      39,
+      18
+    ],
+    "forearm_near": [
+      33,
+      16
+    ],
+    "thigh_far": [
+      47,
+      16
+    ],
+    "shin_far": [
+      41,
+      16
+    ],
+    "thigh_near": [
+      47,
+      16
+    ],
+    "shin_near": [
+      41,
+      16
+    ],
+    "hand": [
+      31,
+      12
+    ],
+    "foot": [
+      34,
+      18
+    ]
+  },
+  "face_offsets": {
+    "eyes": [
+      82,
+      82
+    ],
+    "mouth": [
+      116,
+      152
+    ]
+  },
+  "palette": {
+    "skin": [
+      222,
+      160,
+      119
+    ],
+    "shirt": [
+      59,
+      130,
+      138
+    ],
+    "pants": [
+      55,
+      59,
+      60
+    ],
+    "elbow": [
+      205,
+      146,
+      108
+    ]
+  },
+  "face_coords": {
+    "eyes": [
+      [
+        102,
+        102,
+        15
+      ],
+      [
+        152,
+        100,
+        11
+      ]
+    ],
+    "mouth_center": [
+      132,
+      154
+    ],
+    "mouth_cover": [
+      114,
+      148,
+      152,
+      166
+    ]
+  },
+  "can_blink": true,
+  "arm_geom": {
+    "ua_piv": [
+      42,
+      10
+    ],
+    "ua_len": 132,
+    "fa_piv": [
+      29,
+      10
+    ],
+    "fa_len": 117,
+    "hand_piv": [
+      19,
+      11
+    ]
+  }
+}

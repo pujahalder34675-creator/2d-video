@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "soundFile": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/dvt_style/rhubarb/c7_s7_atul.wav",
+    "duration": 5.00
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.11, "value": "X" },
+    { "start": 0.11, "end": 0.50, "value": "B" },
+    { "start": 0.50, "end": 0.57, "value": "F" },
+    { "start": 0.57, "end": 0.64, "value": "B" },
+    { "start": 0.64, "end": 0.72, "value": "A" },
+    { "start": 0.72, "end": 0.79, "value": "F" },
+    { "start": 0.79, "end": 0.85, "value": "B" },
+    { "start": 0.85, "end": 1.20, "value": "C" },
+    { "start": 1.20, "end": 1.27, "value": "G" },
+    { "start": 1.27, "end": 2.33, "value": "B" },
+    { "start": 2.33, "end": 2.53, "value": "F" },
+    { "start": 2.53, "end": 2.60, "value": "G" },
+    { "start": 2.60, "end": 2.67, "value": "C" },
+    { "start": 2.67, "end": 2.95, "value": "B" },
+    { "start": 2.95, "end": 3.03, "value": "A" },
+    { "start": 3.03, "end": 3.09, "value": "E" },
+    { "start": 3.09, "end": 3.49, "value": "F" },
+    { "start": 3.49, "end": 3.57, "value": "A" },
+    { "start": 3.57, "end": 3.70, "value": "E" },
+    { "start": 3.70, "end": 3.78, "value": "A" },
+    { "start": 3.78, "end": 3.82, "value": "B" },
+    { "start": 3.82, "end": 3.98, "value": "C" },
+    { "start": 3.98, "end": 4.02, "value": "E" },
+    { "start": 4.02, "end": 4.28, "value": "F" },
+    { "start": 4.28, "end": 4.42, "value": "B" },
+    { "start": 4.42, "end": 4.56, "value": "G" },
+    { "start": 4.56, "end": 4.85, "value": "B" },
+    { "start": 4.85, "end": 4.92, "value": "E" },
+    { "start": 4.92, "end": 4.99, "value": "B" },
+    { "start": 4.99, "end": 5.00, "value": "X" }
+  ]
+}

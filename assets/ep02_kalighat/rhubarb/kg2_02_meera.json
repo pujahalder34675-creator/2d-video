@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "soundFile": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/rhubarb/kg2_02_meera.wav",
+    "duration": 5.52
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.27, "value": "X" },
+    { "start": 0.27, "end": 0.45, "value": "B" },
+    { "start": 0.45, "end": 0.59, "value": "C" },
+    { "start": 0.59, "end": 0.73, "value": "B" },
+    { "start": 0.73, "end": 0.95, "value": "X" },
+    { "start": 0.95, "end": 1.69, "value": "B" },
+    { "start": 1.69, "end": 1.83, "value": "C" },
+    { "start": 1.83, "end": 1.97, "value": "E" },
+    { "start": 1.97, "end": 2.01, "value": "B" },
+    { "start": 2.01, "end": 2.19, "value": "C" },
+    { "start": 2.19, "end": 2.68, "value": "B" },
+    { "start": 2.68, "end": 2.87, "value": "F" },
+    { "start": 2.87, "end": 2.92, "value": "E" },
+    { "start": 2.92, "end": 3.10, "value": "C" },
+    { "start": 3.10, "end": 3.17, "value": "B" },
+    { "start": 3.17, "end": 3.31, "value": "C" },
+    { "start": 3.31, "end": 3.76, "value": "B" },
+    { "start": 3.76, "end": 3.97, "value": "F" },
+    { "start": 3.97, "end": 4.05, "value": "A" },
+    { "start": 4.05, "end": 4.49, "value": "F" },
+    { "start": 4.49, "end": 4.70, "value": "B" },
+    { "start": 4.70, "end": 4.78, "value": "A" },
+    { "start": 4.78, "end": 4.92, "value": "C" },
+    { "start": 4.92, "end": 5.06, "value": "B" },
+    { "start": 5.06, "end": 5.52, "value": "X" }
+  ]
+}

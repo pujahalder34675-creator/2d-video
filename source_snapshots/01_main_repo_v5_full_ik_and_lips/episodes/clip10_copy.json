@@ -1,0 +1,91 @@
+{
+  "episode_id": "clip10_copy",
+  "duration": 60.0,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/clips_ref/clip_10/ref_audio.wav",
+  "shots": [
+    {
+      "id": "c10_s1",
+      "start": 0.0,
+      "end": 4.5,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.14,
+      "zoom1": 1.18,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 580,
+          "bottom_y": 1560,
+          "height": 1560,
+          "rhubarb": "c10_s1_atul",
+          "night_tint": 0.97
+        }
+      ]
+    },
+    {
+      "id": "c10_s2",
+      "start": 4.5,
+      "end": 11.5,
+      "type": "hut_door_entry",
+      "bg": "hut_door_closed_night",
+      "walker_id": "sukanya_human"
+    },
+    {
+      "id": "c10_s3",
+      "start": 11.5,
+      "end": 27.0,
+      "type": "scene",
+      "bg": "hut_door_closed_night",
+      "zoom0": 1.02,
+      "zoom1": 1.14,
+      "mist_overlay": true,
+      "characters": []
+    },
+    {
+      "id": "c10_s4",
+      "start": 27.0,
+      "end": 42.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.08,
+      "zoom1": 1.14,
+      "characters": [
+        {
+          "id": "shikha",
+          "x": 430,
+          "bottom_y": 1080,
+          "height": 1040,
+          "rhubarb": "c10_s9_shikha",
+          "night_tint": 0.96
+        },
+        {
+          "id": "atul",
+          "x": 850,
+          "bottom_y": 1100,
+          "height": 1070,
+          "rhubarb": "c10_s10_atul",
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "c10_s5",
+      "start": 42.0,
+      "end": 51.0,
+      "type": "hut_door_entry",
+      "bg": "hut_door_closed_night",
+      "walker_id": "atul"
+    },
+    {
+      "id": "c10_s6",
+      "start": 51.0,
+      "end": 60.0,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.02,
+      "zoom1": 1.16,
+      "characters": []
+    }
+  ]
+}

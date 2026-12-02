@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "soundFile": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/dvt_style/rhubarb/c12_s1_sukanya.wav",
+    "duration": 3.00
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.04, "value": "B" },
+    { "start": 0.04, "end": 0.15, "value": "E" },
+    { "start": 0.15, "end": 0.29, "value": "F" },
+    { "start": 0.29, "end": 0.45, "value": "A" },
+    { "start": 0.45, "end": 0.87, "value": "C" },
+    { "start": 0.87, "end": 1.04, "value": "X" },
+    { "start": 1.04, "end": 1.25, "value": "B" },
+    { "start": 1.25, "end": 1.32, "value": "C" },
+    { "start": 1.32, "end": 1.53, "value": "B" },
+    { "start": 1.53, "end": 1.63, "value": "A" },
+    { "start": 1.63, "end": 1.70, "value": "G" },
+    { "start": 1.70, "end": 1.91, "value": "D" },
+    { "start": 1.91, "end": 2.05, "value": "B" },
+    { "start": 2.05, "end": 2.13, "value": "A" },
+    { "start": 2.13, "end": 2.33, "value": "F" },
+    { "start": 2.33, "end": 2.41, "value": "A" },
+    { "start": 2.41, "end": 2.66, "value": "B" },
+    { "start": 2.66, "end": 2.73, "value": "C" },
+    { "start": 2.73, "end": 2.94, "value": "H" },
+    { "start": 2.94, "end": 3.00, "value": "X" }
+  ]
+}

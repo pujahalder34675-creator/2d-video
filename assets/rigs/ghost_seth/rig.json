@@ -1,0 +1,164 @@
+{
+  "char_id": "ghost_seth",
+  "style": "painted",
+  "base_scale": 1.04,
+  "joints": {
+    "hip_center": [
+      0,
+      -322
+    ],
+    "hip_far": [
+      -20,
+      -312
+    ],
+    "hip_near": [
+      16,
+      -312
+    ],
+    "shoulder_far": [
+      -38,
+      -482
+    ],
+    "shoulder_near": [
+      38,
+      -482
+    ],
+    "neck": [
+      2,
+      -508
+    ]
+  },
+  "lengths": {
+    "thigh": 150,
+    "shin": 152,
+    "upper_arm": 124,
+    "forearm": 116
+  },
+  "pivots": {
+    "torso": [
+      105,
+      222
+    ],
+    "pelvis": [
+      97,
+      36
+    ],
+    "head": [
+      98,
+      206
+    ],
+    "upper_arm_far": [
+      39,
+      18
+    ],
+    "forearm_far": [
+      33,
+      16
+    ],
+    "upper_arm_near": [
+      39,
+      18
+    ],
+    "forearm_near": [
+      33,
+      16
+    ],
+    "thigh_far": [
+      47,
+      16
+    ],
+    "shin_far": [
+      41,
+      16
+    ],
+    "thigh_near": [
+      47,
+      16
+    ],
+    "shin_near": [
+      41,
+      16
+    ],
+    "hand": [
+      31,
+      12
+    ],
+    "foot": [
+      34,
+      18
+    ]
+  },
+  "face_offsets": {
+    "eyes": [
+      82,
+      82
+    ],
+    "mouth": [
+      114,
+      158
+    ]
+  },
+  "palette": {
+    "skin": [
+      139,
+      149,
+      152
+    ],
+    "shirt": [
+      71,
+      53,
+      114
+    ],
+    "pants": [
+      227,
+      225,
+      206
+    ],
+    "elbow": [
+      71,
+      53,
+      114
+    ]
+  },
+  "face_coords": {
+    "eyes": [
+      [
+        114,
+        100,
+        15
+      ],
+      [
+        166,
+        98,
+        11
+      ]
+    ],
+    "mouth_center": [
+      144,
+      162
+    ],
+    "mouth_cover": [
+      128,
+      154,
+      162,
+      172
+    ]
+  },
+  "can_blink": false,
+  "arm_geom": {
+    "ua_piv": [
+      41,
+      9
+    ],
+    "ua_len": 134,
+    "fa_piv": [
+      22,
+      11
+    ],
+    "fa_len": 114,
+    "hand_piv": [
+      18,
+      11
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "soundFile": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/dvt_style/rhubarb/c2_s4_shikha.wav",
+    "duration": 4.00
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.41, "value": "X" },
+    { "start": 0.41, "end": 0.47, "value": "B" },
+    { "start": 0.47, "end": 0.73, "value": "F" },
+    { "start": 0.73, "end": 0.80, "value": "B" },
+    { "start": 0.80, "end": 1.38, "value": "X" },
+    { "start": 1.38, "end": 1.66, "value": "B" },
+    { "start": 1.66, "end": 1.74, "value": "A" },
+    { "start": 1.74, "end": 1.82, "value": "B" },
+    { "start": 1.82, "end": 1.89, "value": "C" },
+    { "start": 1.89, "end": 2.08, "value": "D" },
+    { "start": 2.08, "end": 2.13, "value": "C" },
+    { "start": 2.13, "end": 2.60, "value": "B" },
+    { "start": 2.60, "end": 2.71, "value": "H" },
+    { "start": 2.71, "end": 2.79, "value": "A" },
+    { "start": 2.79, "end": 3.03, "value": "B" },
+    { "start": 3.03, "end": 3.24, "value": "F" },
+    { "start": 3.24, "end": 3.31, "value": "B" },
+    { "start": 3.31, "end": 3.52, "value": "C" },
+    { "start": 3.52, "end": 3.66, "value": "H" },
+    { "start": 3.66, "end": 3.94, "value": "B" },
+    { "start": 3.94, "end": 4.00, "value": "X" }
+  ]
+}

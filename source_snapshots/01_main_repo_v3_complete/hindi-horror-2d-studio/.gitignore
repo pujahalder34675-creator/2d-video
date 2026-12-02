@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+*.mp4
+*.wav
+*.srt
+!assets/sfx/*.wav

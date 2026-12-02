@@ -1,0 +1,6 @@
+numpy<2.2
+pillow>=10.0.0
+scipy>=1.11.0
+soundfile>=0.12.1
+edge-tts>=6.1.12
+PyYAML>=6.0

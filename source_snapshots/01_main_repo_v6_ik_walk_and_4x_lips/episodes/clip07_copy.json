@@ -1,0 +1,153 @@
+{
+  "episode_id": "clip07_copy",
+  "duration": 60.0,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/clips_ref/clip_07/ref_audio.wav",
+  "shots": [
+    {
+      "id": "c7_s1",
+      "start": 0.0,
+      "end": 16.0,
+      "type": "front_bike_approach",
+      "bg": "village_dirt_road_night",
+      "bike_prop": "bike_front_chandanpur",
+      "w0": 540,
+      "w1": 580,
+      "y0": 720,
+      "y1": 730,
+      "stall": true
+    },
+    {
+      "id": "c7_s2",
+      "start": 16.0,
+      "end": 20.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.08,
+      "zoom1": 1.14,
+      "characters": [
+        {
+          "id": "shikha",
+          "x": 740,
+          "bottom_y": 1140,
+          "height": 1100,
+          "mirror": true,
+          "rhubarb": "c7_s6_shikha",
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "c7_s3",
+      "start": 20.0,
+      "end": 34.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.08,
+      "zoom1": 1.14,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 580,
+          "bottom_y": 1180,
+          "height": 1150,
+          "rhubarb": "c7_s7_atul",
+          "night_tint": 0.96
+        },
+        {
+          "id": "shikha",
+          "x": 920,
+          "bottom_y": 1140,
+          "height": 1100,
+          "mirror": true,
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "c7_s4",
+      "start": 34.0,
+      "end": 41.5,
+      "type": "scene",
+      "bg": "village_dirt_road_night",
+      "zoom0": 1.02,
+      "zoom1": 1.1,
+      "mist_overlay": true,
+      "characters": [
+        {
+          "id": "sukanya_human",
+          "x": 640,
+          "bottom_y": 540,
+          "bottom_y1": 670,
+          "height": 220,
+          "height1": 460,
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "c7_s5",
+      "start": 41.5,
+      "end": 45.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.06,
+      "zoom1": 1.1,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 450,
+          "bottom_y": 1060,
+          "height": 1020,
+          "night_tint": 0.96
+        },
+        {
+          "id": "shikha",
+          "x": 850,
+          "bottom_y": 1040,
+          "height": 990,
+          "mirror": true,
+          "rhubarb": "c7_s11_shikha",
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "c7_s6",
+      "start": 45.0,
+      "end": 56.5,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.12,
+      "zoom1": 1.22,
+      "characters": [
+        {
+          "id": "sukanya_human",
+          "x": 640,
+          "bottom_y": 1340,
+          "height": 1320,
+          "rhubarb": "c7_s14_sukanya",
+          "night_tint": 0.98
+        }
+      ]
+    },
+    {
+      "id": "c7_s7",
+      "start": 56.5,
+      "end": 60.0,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.1,
+      "zoom1": 1.15,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 580,
+          "bottom_y": 1460,
+          "height": 1450,
+          "night_tint": 0.96
+        }
+      ]
+    }
+  ]
+}

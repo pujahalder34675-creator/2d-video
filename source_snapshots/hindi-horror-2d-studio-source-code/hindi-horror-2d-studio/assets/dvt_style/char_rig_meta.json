@@ -1,0 +1,195 @@
+{
+  "atul": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/dvt_style/chars/atul.png",
+    "skin_rgb": [
+      220,
+      161,
+      116
+    ],
+    "eyes": [
+      [
+        145,
+        134,
+        19,
+        10
+      ],
+      [
+        205,
+        134,
+        21,
+        10
+      ]
+    ],
+    "mouth": [
+      171,
+      207,
+      19,
+      8
+    ],
+    "blink_period": 3.1,
+    "blink_offset": 0.6
+  },
+  "shikha": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/dvt_style/chars/shikha.png",
+    "skin_rgb": [
+      234,
+      184,
+      152
+    ],
+    "eyes": [
+      [
+        217,
+        118,
+        19,
+        11
+      ],
+      [
+        268,
+        118,
+        16,
+        11
+      ]
+    ],
+    "mouth": [
+      247,
+      174,
+      17,
+      7
+    ],
+    "blink_period": 3.5,
+    "blink_offset": 1.3
+  },
+  "baba_villager_right": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/dvt_style/chars/baba_villager_right.png",
+    "skin_rgb": [
+      186,
+      128,
+      88
+    ],
+    "eyes": [
+      [
+        300,
+        154,
+        24,
+        14
+      ],
+      [
+        375,
+        152,
+        22,
+        14
+      ]
+    ],
+    "mouth": [
+      344,
+      232,
+      18,
+      6
+    ],
+    "blink_period": 2.9,
+    "blink_offset": 0.9,
+    "mustache_overlap": true
+  },
+  "chachi": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/dvt_style/chars/chachi.png",
+    "skin_rgb": [
+      217,
+      153,
+      110
+    ],
+    "eyes": [
+      [
+        234,
+        117,
+        18,
+        10
+      ],
+      [
+        288,
+        117,
+        15,
+        10
+      ]
+    ],
+    "mouth": [
+      264,
+      174,
+      20,
+      9
+    ],
+    "blink_period": 3.4,
+    "blink_offset": 0.4
+  },
+  "chacha": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/dvt_style/chars/chacha.png",
+    "skin_rgb": [
+      208,
+      147,
+      97
+    ],
+    "eyes": [
+      [
+        197,
+        108,
+        15,
+        8
+      ],
+      [
+        242,
+        108,
+        13,
+        8
+      ]
+    ],
+    "mouth": [
+      223,
+      158,
+      16,
+      6
+    ],
+    "blink_period": 3.7,
+    "blink_offset": 1.1,
+    "mustache_overlap": true
+  },
+  "baba_back": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/dvt_style/chars/baba_back.png",
+    "skin_rgb": [
+      186,
+      128,
+      88
+    ],
+    "eyes": [],
+    "mouth": null
+  },
+  "sadhu_baba": {
+    "sprite": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/dvt_style/chars/sadhu_baba.png",
+    "skin_rgb": [
+      208,
+      142,
+      94
+    ],
+    "eyes": [
+      [
+        403,
+        212,
+        22,
+        10
+      ],
+      [
+        466,
+        212,
+        18,
+        10
+      ]
+    ],
+    "mouth": [
+      442,
+      294,
+      20,
+      10
+    ],
+    "blink_period": 4.2,
+    "blink_offset": 0.3,
+    "mustache_overlap": true
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "episode_id": "clip01_chandanpur_copy",
+  "title": "Chandanpur Village Horror — Exact 1-Minute Copy (v2 Refined)",
+  "duration": 60.0,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/clip01_ref/ref_audio.wav",
+  "shots": [
+    {
+      "id": "shot_01", "start": 0.00, "end": 5.75, "type": "driving_car",
+      "scroll_speed": 430.0, "car_x": 665, "car_y": 495, "car_w": 710,
+      "fade_in": 0.45, "fade_out": 0.30
+    },
+    {
+      "id": "shot_02", "start": 5.75, "end": 9.25, "type": "scene",
+      "bg": "night_trees_dialogue", "zoom0": 1.02, "zoom1": 1.07, "pan_x0": 0.5, "pan_x1": 0.5,
+      "parked_car_right": true, "parked_car_x": 965, "parked_car_y": 385,
+      "fade_in": 0.25, "fade_out": 0.30,
+      "characters": [
+        {"id": "shikha", "x": 310, "bottom_y": 760, "height": 675, "mirror": false, "night_tint": 0.96, "phase": 0.3},
+        {"id": "atul", "x": 640, "bottom_y": 765, "height": 705, "mirror": false, "night_tint": 0.96, "phase": 1.4}
+      ]
+    },
+    {
+      "id": "shot_03", "start": 9.25, "end": 15.00, "type": "scene",
+      "bg": "night_forest_pan", "zoom0": 1.18, "zoom1": 1.18, "pan_x0": 0.0, "pan_x1": 1.0, "ease": false,
+      "fade_in": 0.30, "fade_out": 0.30,
+      "characters": []
+    },
+    {
+      "id": "shot_04", "start": 15.00, "end": 22.50, "type": "scene",
+      "bg": "chandanpur_village_sign", "zoom0": 1.18, "zoom1": 1.18, "pan_x0": 1.0, "pan_x1": 0.0, "ease": false,
+      "fade_in": 0.30, "fade_out": 0.30,
+      "characters": []
+    },
+    {
+      "id": "shot_05", "start": 22.50, "end": 26.00, "type": "scene",
+      "bg": "night_trees_dialogue", "zoom0": 1.04, "zoom1": 1.08,
+      "fade_in": 0.25, "fade_out": 0.15,
+      "characters": [
+        {"id": "shikha", "x": 415, "bottom_y": 950, "height": 890, "mirror": false, "night_tint": 0.96, "phase": 0.5},
+        {"id": "atul", "x": 885, "bottom_y": 965, "height": 920, "mirror": false, "night_tint": 0.96, "phase": 1.8}
+      ]
+    },
+    {
+      "id": "shot_06", "start": 26.00, "end": 31.25, "type": "scene",
+      "bg": "night_trees_dialogue", "zoom0": 1.12, "zoom1": 1.16,
+      "fade_in": 0.10, "fade_out": 0.10,
+      "characters": [
+        {"id": "atul", "x": 575, "bottom_y": 1760, "height": 1800, "mirror": false, "rhubarb": "shot6_atul", "night_tint": 0.97, "phase": 0.2}
+      ]
+    },
+    {
+      "id": "shot_07", "start": 31.25, "end": 50.75, "type": "scene",
+      "bg": "night_trees_dialogue", "zoom0": 1.10, "zoom1": 1.18,
+      "fade_in": 0.10, "fade_out": 0.15,
+      "characters": [
+        {"id": "baba_villager_right", "x": 525, "bottom_y": 1510, "height": 1530, "mirror": false, "rhubarb": "shot7_baba", "night_tint": 0.97, "phase": 0.7}
+      ]
+    },
+    {
+      "id": "shot_08", "start": 50.75, "end": 54.50, "type": "scene",
+      "bg": "night_trees_dialogue", "zoom0": 1.04, "zoom1": 1.08,
+      "fade_in": 0.15, "fade_out": 0.15,
+      "characters": [
+        {"id": "shikha", "x": 410, "bottom_y": 1090, "height": 1050, "mirror": false, "night_tint": 0.96, "phase": 0.4},
+        {"id": "atul", "x": 815, "bottom_y": 1110, "height": 1080, "mirror": false, "expression": "smile", "night_tint": 0.96, "phase": 1.6}
+      ]
+    },
+    {
+      "id": "shot_09", "start": 54.50, "end": 60.00, "type": "scene",
+      "bg": "night_trees_dialogue", "zoom0": 1.02, "zoom1": 1.05,
+      "fade_in": 0.15, "fade_out": 0.45,
+      "characters": [
+        {"id": "baba_villager_right", "x": 240, "bottom_y": 810, "height": 710, "mirror": false, "night_tint": 0.96, "phase": 0.1},
+        {"id": "shikha", "x": 765, "bottom_y": 790, "height": 680, "mirror": true, "night_tint": 0.96, "phase": 1.0},
+        {"id": "atul", "x": 1040, "bottom_y": 810, "height": 715, "mirror": false, "rhubarb": "shot9_atul", "night_tint": 0.96, "phase": 2.1}
+      ]
+    }
+  ]
+}

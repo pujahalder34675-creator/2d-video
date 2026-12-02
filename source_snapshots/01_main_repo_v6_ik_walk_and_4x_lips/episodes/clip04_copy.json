@@ -1,0 +1,80 @@
+{
+  "episode_id": "clip04_copy",
+  "title": "Chandanpur Village Horror — Slot 4 Exact Copy",
+  "duration": 60.0,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/clips_ref/clip_04/ref_audio.wav",
+  "shots": [
+    {
+      "id": "c4_s1", "start": 0.0, "end": 6.5, "type": "scene",
+      "bg": "wedding_courtyard_dusk", "zoom0": 1.22, "zoom1": 1.26, "pan_x0": 0.40, "pan_x1": 0.40,
+      "fade_out": 0.25,
+      "characters": [
+        {"id": "atul", "x": 760, "bottom_y": 1520, "height": 1520, "rhubarb": "c4_s1_atul", "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c4_s2", "start": 6.5, "end": 10.0, "type": "scene",
+      "bg": "house_interior_door", "zoom0": 1.08, "zoom1": 1.12, "pan_x0": 0.48, "pan_x1": 0.56,
+      "fade_in": 0.25,
+      "characters": [
+        {"id": "chacha", "x": 420, "x1": 520, "bottom_y": 1220, "height": 1180, "night_tint": 0.99},
+        {"id": "chachi", "x": 960, "bottom_y": 1200, "height": 1150, "mirror": true, "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c4_s3", "start": 10.0, "end": 26.0, "type": "scene",
+      "bg": "house_interior_door", "zoom0": 1.14, "zoom1": 1.20, "pan_x0": 0.56, "pan_x1": 0.58,
+      "characters": [
+        {"id": "chacha", "x": 450, "bottom_y": 1340, "height": 1320, "rhubarb": "c4_s2_chacha", "night_tint": 0.99},
+        {"id": "chachi", "x": 950, "bottom_y": 1310, "height": 1270, "mirror": true, "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c4_s4", "start": 26.0, "end": 35.5, "type": "scene",
+      "bg": "house_interior_door", "zoom0": 1.22, "zoom1": 1.26, "pan_x0": 0.15, "pan_x1": 0.15,
+      "characters": [
+        {"id": "atul", "x": 620, "bottom_y": 1680, "height": 1700, "mirror": true, "rhubarb": "c4_s3_atul", "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c4_s5", "start": 35.5, "end": 39.5, "type": "scene",
+      "bg": "house_interior_door", "zoom0": 1.15, "zoom1": 1.18, "pan_x0": 0.18, "pan_x1": 0.18,
+      "characters": [
+        {"id": "shikha", "x": 400, "bottom_y": 1160, "height": 1120, "expression": "smile", "night_tint": 0.99},
+        {"id": "atul", "x": 860, "bottom_y": 1180, "height": 1160, "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c4_s6", "start": 39.5, "end": 46.0, "type": "scene",
+      "bg": "house_interior_door", "zoom0": 1.0, "zoom1": 1.04, "pan_x0": 0.5, "pan_x1": 0.5,
+      "characters": [
+        {"id": "shikha", "x": 165, "bottom_y": 870, "height": 790, "rhubarb": "c4_s5_shikha", "night_tint": 0.99},
+        {"id": "atul", "x": 380, "bottom_y": 885, "height": 825, "mirror": true, "night_tint": 0.99},
+        {"id": "chacha", "x": 910, "bottom_y": 885, "height": 820, "mirror": true, "night_tint": 0.99},
+        {"id": "chachi", "x": 1110, "bottom_y": 870, "height": 795, "mirror": true, "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c4_s7", "start": 46.0, "end": 53.5, "type": "scene",
+      "bg": "house_interior_door", "zoom0": 1.15, "zoom1": 1.20, "pan_x0": 0.52, "pan_x1": 0.52,
+      "characters": [
+        {"id": "atul", "x": 390, "bottom_y": 1240, "height": 1220, "mirror": true, "night_tint": 0.99},
+        {"id": "chachi", "x": 890, "bottom_y": 1210, "height": 1180, "mirror": true, "rhubarb": "c4_s7_chachi", "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c4_s8", "start": 53.5, "end": 57.0, "type": "scene",
+      "bg": "bike_key_table", "zoom0": 1.0, "zoom1": 1.18, "pan_x0": 0.5, "pan_x1": 0.5,
+      "fade_in": 0.15, "fade_out": 0.15, "characters": []
+    },
+    {
+      "id": "c4_s9", "start": 57.0, "end": 60.0, "type": "scene",
+      "bg": "house_interior_door", "zoom0": 1.15, "zoom1": 1.18, "pan_x0": 0.18, "pan_x1": 0.18,
+      "characters": [
+        {"id": "shikha", "x": 400, "bottom_y": 1160, "height": 1120, "night_tint": 0.99},
+        {"id": "atul", "x": 860, "bottom_y": 1180, "height": 1160, "rhubarb": "c4_s9_atul", "night_tint": 0.99}
+      ]
+    }
+  ]
+}

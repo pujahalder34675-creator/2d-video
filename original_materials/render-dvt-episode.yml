@@ -1,0 +1,98 @@
+name: Render 2D Hindi Horror Episode (CPU Pipeline)
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode_manifest:
+        description: "Path to episode JSON manifest (relative to repo root)"
+        required: true
+        default: "episodes/ep02_kalighat_gaon.json"
+        type: string
+      assets_dir:
+        description: "Path to episode assets directory (relative to repo root)"
+        required: true
+        default: "assets/ep02_kalighat"
+        type: string
+      output_name:
+        description: "Output MP4 filename (without path)"
+        required: true
+        default: "rendered_episode.mp4"
+        type: string
+      generate_tts:
+        description: "Synthesize fresh Hindi audio via edge-tts before rendering (if script provided)"
+        required: false
+        default: false
+        type: boolean
+
+jobs:
+  render-episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install system dependencies (FFmpeg + Devanagari fonts)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-lohit-deva unzip curl
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pillow numpy scipy pyyaml edge-tts
+
+      - name: Install Rhubarb Lip Sync v1.14.0
+        run: |
+          mkdir -p "$HOME/.local/bin"
+          curl -sL https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip -o /tmp/rhubarb.zip
+          unzip -q /tmp/rhubarb.zip -d /tmp/rhubarb_unpack
+          cp -r /tmp/rhubarb_unpack/Rhubarb-Lip-Sync-1.14.0-Linux/* "$HOME/.local/bin/"
+          chmod +x "$HOME/.local/bin/rhubarb"
+          echo "$HOME/.local/bin" >> $GITHUB_PATH
+          "$HOME/.local/bin/rhubarb" --version
+
+      - name: Resolve relative paths in manifest for CI runner
+        run: |
+          python3 - << 'PY'
+          import json, os
+          mp = "${{ inputs.episode_manifest }}"
+          ad = os.path.abspath("${{ inputs.assets_dir }}")
+          # Normalize character sprite paths in char_rig_meta.json to current runner checkout
+          meta_p = os.path.join(ad, "char_rig_meta.json")
+          if os.path.exists(meta_p):
+              meta = json.load(open(meta_p))
+              for k, v in meta.items():
+                  if "sprite" in v:
+                      v["sprite"] = os.path.join(ad, "chars", os.path.basename(v["sprite"]))
+              json.dump(meta, open(meta_p, "w"), indent=2)
+          # Normalize audio_path in manifest if pointing to local audio folder
+          ep = json.load(open(mp))
+          if not os.path.exists(ep["audio_path"]):
+              cand = os.path.join(ad, "audio", os.path.basename(ep["audio_path"]))
+              if os.path.exists(cand):
+                  ep["audio_path"] = cand
+                  json.dump(ep, open(mp, "w"), indent=2)
+          PY
+
+      - name: Render 2D Horror Episode MP4
+        run: |
+          mkdir -p output
+          python3 engine/dvt_pipeline.py \
+            "${{ inputs.episode_manifest }}" \
+            "${{ inputs.assets_dir }}" \
+            "output/${{ inputs.output_name }}"
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 "output/${{ inputs.output_name }}"
+
+      - name: Upload Rendered Video Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: rendered-episode-${{ github.run_number }}
+          path: output/${{ inputs.output_name }}
+          retention-days: 30

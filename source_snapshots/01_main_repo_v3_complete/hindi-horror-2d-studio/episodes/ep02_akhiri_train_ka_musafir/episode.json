@@ -1,0 +1,428 @@
+{
+  "episode_id": "ep02_akhiri_train_ka_musafir",
+  "title_hi": "आखिरी ट्रेन का मुसाफिर",
+  "title_en": "Aakhiri Train Ka Musafir (The Last Train Passenger)",
+  "fps": 24,
+  "internal_fps": 12,
+  "width": 1920,
+  "height": 1080,
+  "metadata": {
+    "language": "hi-IN",
+    "genre": "2D Hindi Railway Horror (Cinematic 2.5D Painted Pipeline)",
+    "author": "hindi-horror-2d-studio",
+    "license": "MIT"
+  },
+  "shots": [
+    {
+      "shot_id": "c01",
+      "act": 1,
+      "set_id": "ep02_cin_01",
+      "speaker": "narrator",
+      "text": "रात के पौने दो बज चुके थे। शिवपुर हॉल्ट के सुनसान प्लेटफॉर्म पर मोहन अकेला आखिरी ट्रेन का इंतजार कर रहा था।",
+      "voice_fx": "narrator",
+      "ambience": "forest_wind",
+      "pause_before": 0.3,
+      "pause_after": 0.3,
+      "smoke_test": true,
+      "characters": [],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 620,
+          "y": 140,
+          "radius": 520,
+          "intensity": 0.72,
+          "color": [
+            255,
+            212,
+            128
+          ],
+          "flicker": 0.65
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "footsteps_gravel",
+          "offset_sec": 0.8,
+          "volume": 0.55
+        }
+      ],
+      "camera": {
+        "preset": "wide",
+        "ken_burns": {
+          "zoom_start": 1.0,
+          "zoom_end": 1.12,
+          "pan_x_start": 20,
+          "pan_x_end": -60,
+          "pan_y_start": 0,
+          "pan_y_end": -10
+        }
+      },
+      "fog_density": 0.36,
+      "night_strength": 0.14,
+      "wind_strength": 1.0
+    },
+    {
+      "shot_id": "c02",
+      "act": 1,
+      "set_id": "ep02_cin_02",
+      "speaker": "raghunath",
+      "text": "अरे बेटा, इतनी रात गए इस सूने स्टेशन पर क्या कर रहे हो? यहां रात को कोई गाड़ी नहीं रुकती!",
+      "voice_fx": "clean",
+      "ambience": "forest_wind",
+      "pause_before": 0.2,
+      "pause_after": 0.25,
+      "smoke_test": true,
+      "characters": [],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 740,
+          "y": 920,
+          "radius": 460,
+          "intensity": 0.65,
+          "color": [
+            255,
+            196,
+            110
+          ],
+          "flicker": 0.45
+        }
+      ],
+      "sfx": [],
+      "camera": {
+        "preset": "wide",
+        "ken_burns": {
+          "zoom_start": 1.02,
+          "zoom_end": 1.1,
+          "pan_x_start": -40,
+          "pan_x_end": 30,
+          "pan_y_start": 0,
+          "pan_y_end": 0
+        }
+      },
+      "fog_density": 0.28,
+      "night_strength": 0.12,
+      "wind_strength": 0.8
+    },
+    {
+      "shot_id": "c03",
+      "act": 1,
+      "set_id": "ep02_cin_03",
+      "speaker": "raghunath",
+      "text": "बारह साल पहले पुराने पुल पर भयानक हादसा हुआ था। अगर आज कोई ट्रेन रुके भी, तो उसमें भूलकर मत चढ़ना!",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.2,
+      "pause_after": 0.3,
+      "smoke_test": true,
+      "characters": [],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 620,
+          "y": 960,
+          "radius": 520,
+          "intensity": 0.72,
+          "color": [
+            255,
+            184,
+            96
+          ],
+          "flicker": 0.55
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 4.5,
+          "volume": 0.85
+        }
+      ],
+      "camera": {
+        "preset": "wide",
+        "ken_burns": {
+          "zoom_start": 1.0,
+          "zoom_end": 1.15,
+          "pan_x_start": 0,
+          "pan_x_end": 0,
+          "pan_y_start": 15,
+          "pan_y_end": -20
+        },
+        "shake_at": 4.5,
+        "shake_intensity": 16.0,
+        "shake_duration": 0.55
+      },
+      "fog_density": 0.24,
+      "night_strength": 0.1,
+      "wind_strength": 0.7
+    },
+    {
+      "shot_id": "c04",
+      "act": 2,
+      "set_id": "ep02_cin_04",
+      "speaker": "narrator",
+      "text": "तभी घने कोहरे को चीरती हुई एक पुरानी जंग लगी ट्रेन तेज हेडलाइट के साथ प्लेटफॉर्म पर आ रुकी।",
+      "voice_fx": "narrator",
+      "ambience": "forest_wind",
+      "pause_before": 0.2,
+      "pause_after": 0.3,
+      "smoke_test": true,
+      "characters": [],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 1440,
+          "y": 540,
+          "radius": 680,
+          "intensity": 0.82,
+          "color": [
+            255,
+            238,
+            178
+          ],
+          "flicker": 0.25
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "truck_drive",
+          "offset_sec": 0.2,
+          "volume": 0.9
+        },
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 0.4,
+          "volume": 0.7
+        }
+      ],
+      "camera": {
+        "preset": "wide",
+        "ken_burns": {
+          "zoom_start": 1.0,
+          "zoom_end": 1.14,
+          "pan_x_start": -50,
+          "pan_x_end": 60,
+          "pan_y_start": 0,
+          "pan_y_end": -10
+        },
+        "shake_at": 0.4,
+        "shake_intensity": 12.0,
+        "shake_duration": 0.8
+      },
+      "fog_density": 0.42,
+      "night_strength": 0.15,
+      "wind_strength": 1.2
+    },
+    {
+      "shot_id": "c05",
+      "act": 2,
+      "set_id": "ep02_cin_05",
+      "speaker": "narrator",
+      "text": "मोहन जैसे ही भीतर चढ़ा, पूरा स्लीपर डिब्बा खाली और बर्फ जैसा ठंडा था। ऊपर का पीला बल्ब बार-बार झपक रहा था।",
+      "voice_fx": "narrator",
+      "ambience": "haveli_dread",
+      "pause_before": 0.2,
+      "pause_after": 0.3,
+      "smoke_test": true,
+      "characters": [],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 900,
+          "y": 135,
+          "radius": 580,
+          "intensity": 0.85,
+          "color": [
+            255,
+            206,
+            120
+          ],
+          "flicker": 0.92
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "gate_creak",
+          "offset_sec": 1.0,
+          "volume": 0.65
+        }
+      ],
+      "camera": {
+        "preset": "wide",
+        "ken_burns": {
+          "zoom_start": 1.0,
+          "zoom_end": 1.16,
+          "pan_x_start": 0,
+          "pan_x_end": -10,
+          "pan_y_start": 10,
+          "pan_y_end": -15
+        }
+      },
+      "fog_density": 0.22,
+      "night_strength": 0.14,
+      "wind_strength": 0.5
+    },
+    {
+      "shot_id": "c06",
+      "act": 3,
+      "set_id": "ep02_cin_06",
+      "speaker": "ghost_seth",
+      "text": "तुमने चेतावनी अनसुनी कर दी बेटा। इस डिब्बे में हर मुसाफिर का टिकट सालों पहले कट चुका है।",
+      "voice_fx": "ghost",
+      "ambience": "haveli_dread",
+      "pause_before": 0.25,
+      "pause_after": 0.3,
+      "smoke_test": true,
+      "characters": [],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 960,
+          "y": 110,
+          "radius": 600,
+          "intensity": 0.8,
+          "color": [
+            235,
+            240,
+            180
+          ],
+          "flicker": 0.85
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 0.15,
+          "volume": 1.0
+        }
+      ],
+      "camera": {
+        "preset": "wide",
+        "ken_burns": {
+          "zoom_start": 1.02,
+          "zoom_end": 1.18,
+          "pan_x_start": 0,
+          "pan_x_end": 0,
+          "pan_y_start": 10,
+          "pan_y_end": -25
+        },
+        "shake_at": 0.15,
+        "shake_intensity": 24.0,
+        "shake_duration": 0.65
+      },
+      "fog_density": 0.26,
+      "night_strength": 0.12,
+      "wind_strength": 0.5
+    },
+    {
+      "shot_id": "c07",
+      "act": 3,
+      "set_id": "ep02_cin_07",
+      "speaker": "raju",
+      "text": "हे भगवान! आप... आप कोई इंसान नहीं हैं! मुझे जाने दो, मुझे इस ट्रेन से बाहर निकलना है!",
+      "voice_fx": "clean",
+      "ambience": "haveli_dread",
+      "pause_before": 0.15,
+      "pause_after": 0.25,
+      "smoke_test": true,
+      "characters": [],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 680,
+          "y": 110,
+          "radius": 580,
+          "intensity": 0.88,
+          "color": [
+            255,
+            204,
+            118
+          ],
+          "flicker": 0.95
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "stinger_boom",
+          "offset_sec": 0.1,
+          "volume": 0.95
+        }
+      ],
+      "camera": {
+        "preset": "wide",
+        "ken_burns": {
+          "zoom_start": 1.06,
+          "zoom_end": 1.2,
+          "pan_x_start": 0,
+          "pan_x_end": 0,
+          "pan_y_start": 0,
+          "pan_y_end": -10
+        },
+        "shake_at": 0.1,
+        "shake_intensity": 26.0,
+        "shake_duration": 0.75
+      },
+      "fog_density": 0.18,
+      "night_strength": 0.1,
+      "wind_strength": 0.5
+    },
+    {
+      "shot_id": "c08",
+      "act": 4,
+      "set_id": "ep02_cin_08",
+      "speaker": "narrator",
+      "text": "सुबह जब मोहन की आंख खुली तो वह खाली बेंच पर था, और उसके हाथ में बारह साल पुराना वही पीला टिकट पड़ा था।",
+      "voice_fx": "narrator",
+      "ambience": "forest_wind",
+      "pause_before": 0.35,
+      "pause_after": 0.9,
+      "smoke_test": true,
+      "characters": [],
+      "props": [],
+      "lights": [
+        {
+          "type": "bulb_flicker",
+          "x": 880,
+          "y": 210,
+          "radius": 440,
+          "intensity": 0.55,
+          "color": [
+            255,
+            212,
+            138
+          ],
+          "flicker": 0.35
+        }
+      ],
+      "sfx": [
+        {
+          "sfx_id": "paper_rustle",
+          "offset_sec": 4.2,
+          "volume": 0.85
+        }
+      ],
+      "camera": {
+        "preset": "wide",
+        "ken_burns": {
+          "zoom_start": 1.12,
+          "zoom_end": 1.0,
+          "pan_x_start": -60,
+          "pan_x_end": 30,
+          "pan_y_start": 15,
+          "pan_y_end": 0
+        }
+      },
+      "fog_density": 0.38,
+      "night_strength": 0.1,
+      "wind_strength": 1.0
+    }
+  ]
+}

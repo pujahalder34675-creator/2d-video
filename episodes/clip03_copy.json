@@ -1,0 +1,80 @@
+{
+  "episode_id": "clip03_copy",
+  "title": "Chandanpur Village Horror — Slot 3 Exact Copy",
+  "duration": 60.0,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/clips_ref/clip_03/ref_audio.wav",
+  "shots": [
+    {
+      "id": "c3_s1", "start": 0.0, "end": 2.2, "type": "scene",
+      "bg": "wedding_courtyard_dusk", "zoom0": 1.15, "zoom1": 1.17, "pan_x0": 0.60, "pan_x1": 0.60,
+      "characters": [
+        {"id": "atul", "x": 465, "bottom_y": 1130, "height": 1100, "rhubarb": "c3_s1_atul", "night_tint": 0.99},
+        {"id": "shikha", "x": 925, "bottom_y": 1110, "height": 1065, "mirror": true, "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c3_s2", "start": 2.2, "end": 10.5, "type": "scene",
+      "bg": "wedding_courtyard_dusk", "zoom0": 1.14, "zoom1": 1.18, "pan_x0": 0.30, "pan_x1": 0.30,
+      "characters": [
+        {"id": "chachi", "x": 370, "bottom_y": 1180, "height": 1130, "rhubarb": "c3_s2_chachi", "night_tint": 0.99},
+        {"id": "chacha", "x": 890, "bottom_y": 1200, "height": 1160, "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c3_s3", "start": 10.5, "end": 16.5, "type": "scene",
+      "bg": "wedding_courtyard_dusk", "zoom0": 1.15, "zoom1": 1.19, "pan_x0": 0.60, "pan_x1": 0.60,
+      "characters": [
+        {"id": "atul", "x": 465, "bottom_y": 1130, "height": 1100, "rhubarb": "c3_s3_atul", "night_tint": 0.99},
+        {"id": "shikha", "x": 925, "bottom_y": 1110, "height": 1065, "mirror": true, "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c3_s4", "start": 16.5, "end": 24.5, "type": "scene",
+      "bg": "wedding_courtyard_dusk", "zoom0": 1.24, "zoom1": 1.28, "pan_x0": 0.25, "pan_x1": 0.25,
+      "characters": [
+        {"id": "chachi", "x": 540, "bottom_y": 1620, "height": 1600, "rhubarb": "c3_s4_chachi", "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c3_s5", "start": 24.5, "end": 30.0, "type": "scene",
+      "bg": "hut_door_closed_night", "zoom0": 1.04, "zoom1": 1.12, "pan_x0": 0.2, "pan_x1": 0.8,
+      "fade_in": 0.25, "fade_out": 0.25, "characters": []
+    },
+    {
+      "id": "c3_s6", "start": 30.0, "end": 37.0, "type": "scene",
+      "bg": "wedding_courtyard_dusk", "zoom0": 1.16, "zoom1": 1.12, "pan_x0": 0.45, "pan_x1": 0.62,
+      "fade_in": 0.20,
+      "characters": [
+        {"id": "atul", "x": 480, "bottom_y": 1150, "height": 1120, "night_tint": 0.99},
+        {"id": "shikha", "x": 935, "bottom_y": 1130, "height": 1085, "mirror": true, "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c3_s7", "start": 37.0, "end": 44.0, "type": "scene",
+      "bg": "wedding_courtyard_dusk", "zoom0": 1.22, "zoom1": 1.26, "pan_x0": 0.40, "pan_x1": 0.40,
+      "characters": [
+        {"id": "atul", "x": 580, "bottom_y": 1680, "height": 1700, "rhubarb": "c3_s7_atul", "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c3_s8", "start": 44.0, "end": 46.8, "type": "scene",
+      "bg": "wedding_courtyard_dusk", "zoom0": 1.20, "zoom1": 1.24, "pan_x0": 0.28, "pan_x1": 0.28,
+      "characters": [
+        {"id": "chachi", "x": 540, "bottom_y": 1520, "height": 1500, "night_tint": 0.99}
+      ]
+    },
+    {
+      "id": "c3_s9", "start": 46.8, "end": 50.0, "type": "scene",
+      "bg": "swamp_pond_night", "zoom0": 1.05, "zoom1": 1.14, "pan_x0": 0.2, "pan_x1": 0.7,
+      "mist_overlay": true, "fade_in": 0.20, "fade_out": 0.20, "characters": []
+    },
+    {
+      "id": "c3_s10", "start": 50.0, "end": 60.0, "type": "scene",
+      "bg": "wedding_courtyard_dusk", "zoom0": 1.20, "zoom1": 1.26, "pan_x0": 0.28, "pan_x1": 0.28,
+      "characters": [
+        {"id": "chachi", "x": 540, "bottom_y": 1520, "height": 1500, "rhubarb": "c3_s10_chachi", "night_tint": 0.99}
+      ]
+    }
+  ]
+}

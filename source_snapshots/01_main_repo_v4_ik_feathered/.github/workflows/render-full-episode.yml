@@ -1,0 +1,196 @@
+name: Render Full 16+ Min Hindi Horror Episode
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode folder name under episodes/"
+        required: true
+        default: "ep01_aadhi_raat_ka_sauda"
+      mode:
+        description: "Render full 16+ minute episode or 45-second smoke subset"
+        required: true
+        type: choice
+        options:
+          - full
+          - smoke
+        default: "full"
+      tts_backend:
+        description: "Hindi TTS backend"
+        required: true
+        type: choice
+        options:
+          - edge-tts
+          - gemini
+          - elevenlabs
+          - offline
+        default: "edge-tts"
+      chunks:
+        description: "Number of parallel render chunks (must match matrix)"
+        required: true
+        default: "8"
+
+jobs:
+  prepare_audio_and_timeline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install FFmpeg, fonts & Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-ui-core unzip curl
+          pip install -r requirements.txt
+
+      - name: Install Rhubarb Lip Sync v1.14.0 (Linux CPU)
+        run: |
+          curl -sSL -o rhubarb.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+          unzip -q rhubarb.zip -d /tmp/rhubarb_pkg
+          sudo cp /tmp/rhubarb_pkg/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb /usr/local/bin/rhubarb
+          sudo cp -r /tmp/rhubarb_pkg/Rhubarb-Lip-Sync-1.14.0-Linux/res /usr/local/bin/res
+          sudo chmod +x /usr/local/bin/rhubarb
+          rhubarb --version
+
+      - name: Generate starter assets if missing
+        run: python3 assets_builder/generate_starter_assets.py
+
+      - name: Synthesize Hindi voices, Rhubarb phonetic cues & -14 LUFS master audio
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          python3 -m audio_pipeline.audio_mixer \
+            --episode "episodes/${{ inputs.episode }}/episode.json" \
+            --mode "${{ inputs.mode }}" \
+            --tts-backend "${{ inputs.tts_backend }}" \
+            --build-dir "build/${{ inputs.episode }}"
+
+      - name: Validate episode schema & duration (>=960s in full mode)
+        run: |
+          python3 tools/validate_episode.py \
+            "episodes/${{ inputs.episode }}/episode.json" \
+            --timeline "build/${{ inputs.episode }}/timeline.json" \
+            --mode "${{ inputs.mode }}"
+
+      - name: Generate 4x4 QA contact sheet
+        run: |
+          python3 tools/qa_contact_sheet.py \
+            --episode "episodes/${{ inputs.episode }}/episode.json" \
+            --timeline "build/${{ inputs.episode }}/timeline.json" \
+            --out "build/${{ inputs.episode }}/qa_contact_sheet.png"
+
+      - name: Upload build state artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-state-${{ inputs.episode }}
+          path: |
+            build/${{ inputs.episode }}/timeline.json
+            build/${{ inputs.episode }}/mouth_cues/
+            build/${{ inputs.episode }}/master_audio.wav
+            build/${{ inputs.episode }}/${{ inputs.episode }}.srt
+            build/${{ inputs.episode }}/qa_contact_sheet.png
+
+  render_chunks:
+    needs: prepare_audio_and_timeline
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install FFmpeg, fonts & Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-ui-core
+          pip install -r requirements.txt
+
+      - name: Generate starter assets if missing
+        run: python3 assets_builder/generate_starter_assets.py
+
+      - name: Download build state
+        uses: actions/download-artifact@v4
+        with:
+          name: build-state-${{ inputs.episode }}
+          path: build/${{ inputs.episode }}
+
+      - name: Render chunk ${{ matrix.chunk }} of ${{ inputs.chunks }}
+        run: |
+          python3 tools/render_chunk.py \
+            --episode "episodes/${{ inputs.episode }}/episode.json" \
+            --build-dir "build/${{ inputs.episode }}" \
+            --chunk "${{ matrix.chunk }}" \
+            --total-chunks "${{ inputs.chunks }}" \
+            --workers 4
+
+      - name: Upload chunk_${{ matrix.chunk }}.mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ inputs.episode }}-${{ matrix.chunk }}
+          path: build/${{ inputs.episode }}/chunks/chunk_${{ matrix.chunk }}.mp4
+
+  stitch_and_publish:
+    needs: render_chunks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install FFmpeg & Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt
+
+      - name: Download build state
+        uses: actions/download-artifact@v4
+        with:
+          name: build-state-${{ inputs.episode }}
+          path: build/${{ inputs.episode }}
+
+      - name: Download all rendered chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-${{ inputs.episode }}-*
+          merge-multiple: true
+          path: build/${{ inputs.episode }}/chunks
+
+      - name: Stitch chunks, mux mastered AAC audio & run ffprobe validation
+        run: |
+          python3 tools/stitch_episode.py \
+            --episode "episodes/${{ inputs.episode }}/episode.json" \
+            --build-dir "build/${{ inputs.episode }}" \
+            --total-chunks "${{ inputs.chunks }}"
+
+      - name: Publish final 16+ min MP4, SRT & QA contact sheet
+        uses: actions/upload-artifact@v4
+        with:
+          name: final-${{ inputs.episode }}-${{ inputs.mode }}
+          path: |
+            build/${{ inputs.episode }}/${{ inputs.episode }}.mp4
+            build/${{ inputs.episode }}/${{ inputs.episode }}.srt
+            build/${{ inputs.episode }}/qa_contact_sheet.png

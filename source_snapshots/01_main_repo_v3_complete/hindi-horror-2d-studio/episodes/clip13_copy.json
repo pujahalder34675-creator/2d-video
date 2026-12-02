@@ -1,0 +1,96 @@
+{
+  "episode_id": "clip13_copy",
+  "duration": 60.0,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/clips_ref/clip_13/ref_audio.wav",
+  "shots": [
+    {
+      "id": "c13_s1",
+      "start": 0.0,
+      "end": 20.5,
+      "type": "quicksand_sink",
+      "bg": "black_swamp_close",
+      "mud_y": 485,
+      "sink0": 140,
+      "sink1": 310,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 640,
+          "height": 920
+        }
+      ]
+    },
+    {
+      "id": "c13_s2",
+      "start": 20.5,
+      "end": 24.5,
+      "type": "quicksand_sink",
+      "bg": "black_swamp_close",
+      "mud_y": 485,
+      "sink0": 310,
+      "sink1": 360,
+      "characters": [
+        {
+          "id": "atul",
+          "x": 640,
+          "height": 920,
+          "rhubarb": "c13_s5_atul"
+        }
+      ]
+    },
+    {
+      "id": "c13_s3",
+      "start": 24.5,
+      "end": 41.0,
+      "type": "smoke_dissolve",
+      "bg": "hut_door_closed_night",
+      "bg_after": "black_swamp_close"
+    },
+    {
+      "id": "c13_s4",
+      "start": 41.0,
+      "end": 45.5,
+      "type": "scene",
+      "bg": "black_swamp_close",
+      "zoom0": 1.12,
+      "zoom1": 1.18,
+      "characters": [
+        {
+          "id": "shikha",
+          "x": 640,
+          "bottom_y": 1420,
+          "height": 1420,
+          "night_tint": 0.95
+        }
+      ]
+    },
+    {
+      "id": "c13_s5",
+      "start": 45.5,
+      "end": 60.0,
+      "type": "scene",
+      "bg": "black_swamp_close",
+      "zoom0": 1.04,
+      "zoom1": 1.14,
+      "mist_overlay": true,
+      "fade_out": 0.5,
+      "characters": [
+        {
+          "id": "giant_mud_witch",
+          "x": 450,
+          "bottom_y": 740,
+          "height": 760,
+          "night_tint": 0.98
+        },
+        {
+          "id": "sukanya_demon",
+          "x": 880,
+          "bottom_y": 730,
+          "height": 680,
+          "night_tint": 0.98
+        }
+      ]
+    }
+  ]
+}

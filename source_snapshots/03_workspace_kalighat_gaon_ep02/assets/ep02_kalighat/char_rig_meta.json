@@ -1,0 +1,195 @@
+{
+  "vikram": {
+    "sprite": "chars/vikram.png",
+    "skin_rgb": [
+      217,
+      149,
+      100
+    ],
+    "eyes": [
+      [
+        98,
+        120,
+        14,
+        8
+      ],
+      [
+        147,
+        119,
+        15,
+        8
+      ]
+    ],
+    "mouth": [
+      120,
+      169,
+      15,
+      7
+    ],
+    "blink_period": 3.2,
+    "blink_offset": 0.5
+  },
+  "meera": {
+    "sprite": "chars/meera.png",
+    "skin_rgb": [
+      232,
+      168,
+      125
+    ],
+    "eyes": [
+      [
+        189,
+        108,
+        15,
+        9
+      ],
+      [
+        237,
+        108,
+        13,
+        9
+      ]
+    ],
+    "mouth": [
+      216,
+      157,
+      15,
+      7
+    ],
+    "blink_period": 3.6,
+    "blink_offset": 1.2
+  },
+  "chaukidar_kaka": {
+    "sprite": "chars/chaukidar_kaka.png",
+    "skin_rgb": [
+      195,
+      127,
+      76
+    ],
+    "eyes": [
+      [
+        255,
+        111,
+        14,
+        8
+      ],
+      [
+        296,
+        111,
+        12,
+        8
+      ]
+    ],
+    "mouth": [
+      285,
+      155,
+      14,
+      5
+    ],
+    "blink_period": 2.9,
+    "blink_offset": 0.8,
+    "mustache_overlap": true
+  },
+  "bua": {
+    "sprite": "chars/bua.png",
+    "skin_rgb": [
+      234,
+      166,
+      119
+    ],
+    "eyes": [
+      [
+        205,
+        114,
+        18,
+        9
+      ],
+      [
+        260,
+        114,
+        14,
+        9
+      ]
+    ],
+    "mouth": [
+      236,
+      174,
+      18,
+      8
+    ],
+    "blink_period": 3.4,
+    "blink_offset": 0.4
+  },
+  "tauji": {
+    "sprite": "chars/tauji.png",
+    "skin_rgb": [
+      214,
+      153,
+      108
+    ],
+    "eyes": [
+      [
+        220,
+        116,
+        16,
+        8
+      ],
+      [
+        270,
+        116,
+        13,
+        8
+      ]
+    ],
+    "mouth": [
+      254,
+      168,
+      16,
+      6
+    ],
+    "blink_period": 3.7,
+    "blink_offset": 1.1,
+    "mustache_overlap": true
+  },
+  "kaka_back": {
+    "sprite": "chars/kaka_back.png",
+    "skin_rgb": [
+      195,
+      127,
+      76
+    ],
+    "eyes": [],
+    "mouth": null
+  },
+  "sadhu_baba": {
+    "sprite": "chars/sadhu_baba.png",
+    "skin_rgb": [
+      208,
+      142,
+      94
+    ],
+    "eyes": [
+      [
+        403,
+        212,
+        22,
+        10
+      ],
+      [
+        466,
+        212,
+        18,
+        10
+      ]
+    ],
+    "mouth": [
+      442,
+      294,
+      20,
+      10
+    ],
+    "blink_period": 4.2,
+    "blink_offset": 0.3,
+    "mustache_overlap": true
+  }
+}

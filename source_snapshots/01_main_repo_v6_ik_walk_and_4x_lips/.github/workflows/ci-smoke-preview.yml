@@ -1,0 +1,71 @@
+name: CI Smoke Preview
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  smoke-preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install FFmpeg & Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-ui-core unzip curl
+          pip install -r requirements.txt
+
+      - name: Install Rhubarb Lip Sync v1.14.0 (Linux CPU)
+        run: |
+          curl -sSL -o rhubarb.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip
+          unzip -q rhubarb.zip -d /tmp/rhubarb_pkg
+          sudo cp /tmp/rhubarb_pkg/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb /usr/local/bin/rhubarb
+          sudo cp -r /tmp/rhubarb_pkg/Rhubarb-Lip-Sync-1.14.0-Linux/res /usr/local/bin/res
+          sudo chmod +x /usr/local/bin/rhubarb
+          rhubarb --version
+
+      - name: Generate starter 2D assets
+        run: python3 assets_builder/generate_starter_assets.py
+
+      - name: Validate full flagship episode.json
+        run: python3 tools/validate_episode.py episodes/ep01_aadhi_raat_ka_sauda/episode.json
+
+      - name: Build 45-second smoke audio, Rhubarb cues & timeline
+        run: |
+          python3 -m audio_pipeline.audio_mixer \
+            --episode episodes/ep01_aadhi_raat_ka_sauda/episode.json \
+            --mode smoke \
+            --tts-backend offline \
+            --build-dir build/ci_smoke
+
+      - name: Render 4x4 QA contact sheet
+        run: |
+          python3 tools/qa_contact_sheet.py \
+            --episode episodes/ep01_aadhi_raat_ka_sauda/episode.json \
+            --timeline build/ci_smoke/timeline.json \
+            --out build/ci_smoke/qa_contact_sheet.png
+
+      - name: Render smoke chunks & stitch MP4
+        run: |
+          python3 tools/render_chunk.py --episode episodes/ep01_aadhi_raat_ka_sauda/episode.json --build-dir build/ci_smoke --chunk 0 --total-chunks 2 --workers 2
+          python3 tools/render_chunk.py --episode episodes/ep01_aadhi_raat_ka_sauda/episode.json --build-dir build/ci_smoke --chunk 1 --total-chunks 2 --workers 2
+          python3 tools/stitch_episode.py --episode episodes/ep01_aadhi_raat_ka_sauda/episode.json --build-dir build/ci_smoke --total-chunks 2
+
+      - name: Upload smoke preview & QA contact sheet
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-preview-artifacts
+          path: |
+            build/ci_smoke/ep01_aadhi_raat_ka_sauda.mp4
+            build/ci_smoke/ep01_aadhi_raat_ka_sauda.srt
+            build/ci_smoke/qa_contact_sheet.png

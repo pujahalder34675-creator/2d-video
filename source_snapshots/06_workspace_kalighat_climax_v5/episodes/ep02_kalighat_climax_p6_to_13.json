@@ -1,0 +1,343 @@
+{
+  "episode_id": "ep02_kalighat_climax_p6_to_13",
+  "title": "Kalighat Gaon \u2014 Next 2 Minutes Horror Climax (v2 Clean Cast & Framing)",
+  "duration": 126.942,
+  "fps": 30,
+  "audio_path": "/working_dir/c_d43f0df80bf06fa4/artifacts/file_generation/ttl=63d/intermediate/hindi-horror-2d-studio/assets/ep02_kalighat/audio/ep02_climax_p6_13_master.wav",
+  "shots": [
+    {
+      "id": "kc_s1",
+      "start": 0.0,
+      "end": 14.292,
+      "type": "scene",
+      "bg": "giant_banyan_night",
+      "zoom0": 1.14,
+      "zoom1": 1.24,
+      "storm_rain": true,
+      "characters": [
+        {
+          "id": "sadhu_baba",
+          "x": 650,
+          "bottom_y": 1100,
+          "height": 1040,
+          "rhubarb": "kg3_01_sadhu",
+          "night_tint": 0.98
+        }
+      ]
+    },
+    {
+      "id": "kc_s2",
+      "start": 14.292,
+      "end": 20.203,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.06,
+      "zoom1": 1.12,
+      "storm_rain": true,
+      "characters": [
+        {
+          "id": "vikram",
+          "x": 455,
+          "bottom_y": 1090,
+          "height": 1060,
+          "rhubarb": "kg3_02_vikram",
+          "night_tint": 0.97
+        },
+        {
+          "id": "meera",
+          "x": 860,
+          "bottom_y": 1065,
+          "height": 1020,
+          "mirror": true,
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "kc_s3",
+      "start": 20.203,
+      "end": 28.621,
+      "type": "front_bike_approach",
+      "bg": "village_dirt_road_night",
+      "bike_prop": "bike_front_kalighat",
+      "w0": 260,
+      "w1": 540,
+      "y0": 560,
+      "y1": 720,
+      "mist_overlay": true,
+      "storm_rain": true
+    },
+    {
+      "id": "kc_s4",
+      "start": 28.621,
+      "end": 33.672,
+      "type": "front_bike_approach",
+      "bg": "village_dirt_road_night",
+      "bike_prop": "bike_front_kalighat",
+      "w0": 540,
+      "w1": 620,
+      "y0": 720,
+      "y1": 740,
+      "stall": true,
+      "storm_rain": true
+    },
+    {
+      "id": "kc_s5",
+      "start": 33.672,
+      "end": 38.91,
+      "type": "scene",
+      "bg": "village_dirt_road_night",
+      "zoom0": 1.02,
+      "zoom1": 1.1,
+      "mist_overlay": true,
+      "storm_rain": true,
+      "characters": [
+        {
+          "id": "maya_human",
+          "x": 640,
+          "bottom_y": 550,
+          "bottom_y1": 685,
+          "height": 250,
+          "height1": 510,
+          "night_tint": 0.96
+        }
+      ]
+    },
+    {
+      "id": "kc_s6",
+      "start": 38.91,
+      "end": 46.882,
+      "type": "scene",
+      "bg": "night_trees_dialogue",
+      "zoom0": 1.12,
+      "zoom1": 1.18,
+      "storm_rain": true,
+      "characters": [
+        {
+          "id": "maya_human",
+          "x": 640,
+          "bottom_y": 1460,
+          "height": 1460,
+          "rhubarb": "kg3_04_maya",
+          "night_tint": 0.97
+        }
+      ]
+    },
+    {
+      "id": "kc_s7",
+      "start": 46.882,
+      "end": 53.456,
+      "type": "scene",
+      "bg": "swamp_pond_night",
+      "zoom0": 1.02,
+      "zoom1": 1.12,
+      "mist_overlay": true,
+      "storm_rain": true,
+      "characters": []
+    },
+    {
+      "id": "kc_s8",
+      "start": 53.456,
+      "end": 60.03,
+      "type": "shrine_door_entry",
+      "bg": "kalighat_ruin_shrine",
+      "walker_id": "maya_back",
+      "storm_rain": true
+    },
+    {
+      "id": "kc_s9",
+      "start": 60.03,
+      "end": 64.725,
+      "type": "scene",
+      "bg": "kalighat_ruin_shrine",
+      "zoom0": 1.02,
+      "zoom1": 1.14,
+      "mist_overlay": true,
+      "storm_rain": true,
+      "characters": []
+    },
+    {
+      "id": "kc_s10",
+      "start": 64.725,
+      "end": 70.36,
+      "type": "shrine_door_entry",
+      "bg": "kalighat_ruin_shrine",
+      "walker_id": "vikram_back",
+      "storm_rain": true
+    },
+    {
+      "id": "kc_s11",
+      "start": 70.36,
+      "end": 78.808,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.06,
+      "zoom1": 1.22,
+      "characters": [
+        {
+          "id": "kalighat_dayan",
+          "x": 640,
+          "bottom_y": 1000,
+          "height": 1000,
+          "night_tint": 0.98
+        }
+      ]
+    },
+    {
+      "id": "kc_s12",
+      "start": 78.808,
+      "end": 87.96,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.1,
+      "zoom1": 1.24,
+      "characters": [
+        {
+          "id": "maya_demon",
+          "x": 640,
+          "bottom_y": 1320,
+          "height": 1300,
+          "night_tint": 0.98
+        }
+      ]
+    },
+    {
+      "id": "kc_s13",
+      "start": 87.96,
+      "end": 94.317,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.14,
+      "zoom1": 1.22,
+      "characters": [
+        {
+          "id": "maya_demon",
+          "x": 660,
+          "bottom_y": 1320,
+          "height": 1300,
+          "rhubarb": "kg3_07_maya",
+          "night_tint": 0.99
+        }
+      ]
+    },
+    {
+      "id": "kc_s14",
+      "start": 94.317,
+      "end": 101.8,
+      "type": "scene",
+      "bg": "hut_interior_bones",
+      "zoom0": 1.04,
+      "zoom1": 1.16,
+      "characters": [
+        {
+          "id": "kalighat_dayan",
+          "x": 500,
+          "bottom_y": 980,
+          "height": 980,
+          "rhubarb": "kg3_08_witch",
+          "night_tint": 0.99
+        },
+        {
+          "id": "maya_demon",
+          "x": 950,
+          "bottom_y": 940,
+          "height": 880,
+          "night_tint": 0.97
+        }
+      ]
+    },
+    {
+      "id": "kc_s15_run",
+      "start": 101.8,
+      "end": 106.374,
+      "type": "ik_run_scene",
+      "bg": "village_dirt_road_night",
+      "running": true,
+      "storm_rain": true,
+      "characters": [
+        {
+          "id": "vikram",
+          "x0": 260,
+          "x1": 980,
+          "ground_y": 685,
+          "height": 480,
+          "facing_right": true
+        }
+      ]
+    },
+    {
+      "id": "kc_s15",
+      "start": 106.374,
+      "end": 108.611,
+      "type": "quicksand_sink",
+      "bg": "black_swamp_close",
+      "mud_y": 515,
+      "sink0": 180,
+      "sink1": 275,
+      "storm_rain": true,
+      "characters": [
+        {
+          "id": "vikram",
+          "x": 640,
+          "height": 640,
+          "rhubarb": "kg3_09_vikram"
+        }
+      ]
+    },
+    {
+      "id": "kc_s16",
+      "start": 108.611,
+      "end": 116.31,
+      "type": "quicksand_sink",
+      "bg": "black_swamp_close",
+      "mud_y": 515,
+      "sink0": 275,
+      "sink1": 365,
+      "storm_rain": true,
+      "characters": [
+        {
+          "id": "vikram",
+          "x": 640,
+          "height": 640
+        }
+      ]
+    },
+    {
+      "id": "kc_s17",
+      "start": 116.31,
+      "end": 121.809,
+      "type": "smoke_dissolve",
+      "bg": "kalighat_ruin_shrine",
+      "bg_after": "black_swamp_close",
+      "storm_rain": true
+    },
+    {
+      "id": "kc_s18",
+      "start": 121.809,
+      "end": 126.942,
+      "type": "scene",
+      "bg": "black_swamp_close",
+      "zoom0": 1.04,
+      "zoom1": 1.16,
+      "mist_overlay": true,
+      "storm_rain": true,
+      "fade_out": 0.65,
+      "characters": [
+        {
+          "id": "kalighat_dayan",
+          "x": 450,
+          "bottom_y": 740,
+          "height": 760,
+          "night_tint": 0.99
+        },
+        {
+          "id": "maya_demon",
+          "x": 880,
+          "bottom_y": 730,
+          "height": 680,
+          "night_tint": 0.99
+        }
+      ]
+    }
+  ]
+}

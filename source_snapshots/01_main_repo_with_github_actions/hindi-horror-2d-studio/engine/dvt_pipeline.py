@@ -1,0 +1,492 @@
+"""
+Reusable Dark-Village-Toons Style 2D Cel-Shaded Episode Engine (v3 Storm + Stride + Natural Mouth)
+100% CPU deterministic Python (Pillow + NumPy + Rhubarb Lip Sync + FFmpeg).
+"""
+import os, json, math, subprocess, time
+from concurrent.futures import ProcessPoolExecutor
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+import sys
+sys.path.insert(0, os.path.dirname(__file__))
+from living_bg import smooth_walk_warp, animate_dholak_courtyard, render_hut_door_entry
+
+W, H = 1280, 720
+FPS = 30
+_CACHE = {}
+
+def _load_assets(dvt_dir):
+    if _CACHE.get("_dir") == dvt_dir:
+        return _CACHE
+    _CACHE.clear()
+    _CACHE["_dir"] = dvt_dir
+    with open(f"{dvt_dir}/char_rig_meta.json") as f:
+        _CACHE["rig_meta"] = json.load(f)
+    _CACHE["chars"] = {}
+    for name, meta in _CACHE["rig_meta"].items():
+        sp_p = meta["sprite"] if os.path.isabs(meta["sprite"]) else os.path.join(dvt_dir, meta["sprite"])
+        if not os.path.exists(sp_p): sp_p = os.path.join(dvt_dir, "chars", os.path.basename(meta["sprite"]))
+        if os.path.exists(sp_p):
+            _CACHE["chars"][name] = Image.open(sp_p).convert("RGBA")
+
+    _CACHE["bgs"] = {}
+    bg_dir = f"{dvt_dir}/bgs"
+    for fn in sorted(os.listdir(bg_dir)):
+        if fn.endswith((".png", ".jpg", ".jpeg")):
+            _CACHE["bgs"][os.path.splitext(fn)[0]] = Image.open(f"{bg_dir}/{fn}").convert("RGB")
+
+    if "night_road_scroll" in _CACHE["bgs"]:
+        road = _CACHE["bgs"]["night_road_scroll"]
+        road_flip = road.transpose(Image.FLIP_LEFT_RIGHT)
+        tile = Image.new("RGB", (road.width * 2, road.height))
+        tile.paste(road, (0, 0))
+        tile.paste(road_flip, (road.width, 0))
+        _CACHE["road_tile"] = tile
+
+    props_dir = f"{dvt_dir}/props"
+    _CACHE["props"] = {}
+    if os.path.isdir(props_dir):
+        for fn in os.listdir(props_dir):
+            if fn.endswith(".png"):
+                _CACHE["props"][fn[:-4]] = Image.open(f"{props_dir}/{fn}").convert("RGBA")
+
+    _CACHE["car"] = _CACHE["props"].get("blue_hatchback_left")
+    _CACHE["w_front"] = _CACHE["props"].get("car_wheel_front")
+    _CACHE["w_rear"] = _CACHE["props"].get("car_wheel_rear")
+
+    vmeta_p = f"{dvt_dir}/vehicle_meta.json"
+    if os.path.exists(vmeta_p):
+        with open(vmeta_p) as f:
+            _CACHE["vmeta"] = json.load(f)
+    else:
+        _CACHE["vmeta"] = {"front": [223, 366, 86], "rear": [973, 366, 86]}
+
+    _CACHE["rhubarb"] = {}
+    rh_dir = f"{dvt_dir}/rhubarb"
+    if os.path.isdir(rh_dir):
+        for fn in os.listdir(rh_dir):
+            if fn.endswith(".json"):
+                with open(f"{rh_dir}/{fn}") as f:
+                    _CACHE["rhubarb"][fn[:-5]] = json.load(f).get("mouthCues", [])
+    return _CACHE
+
+def _get_viseme(cues, local_t):
+    for c in cues:
+        if c["start"] <= local_t < c["end"]:
+            return c["value"]
+    return "X"
+
+def _apply_walk_stride(sp, t_global, phase=0.0, stride_freq=7.2):
+    """Genuine 2-legged alternating walk/stride animation on walking sprites."""
+    arr = np.array(sp, dtype=np.uint8)
+    sh, sw = arr.shape[:2]
+    hip_y = int(sh * 0.56)
+    mid_x = int(sw * 0.50)
+
+    s = math.sin(t_global * stride_freq + phase)
+    l_lift = max(0.0, s) * 20.0
+    r_lift = max(0.0, -s) * 20.0
+    l_dx = int(round(s * 8.0))
+    r_dx = int(round(-s * 8.0))
+
+    out = np.zeros_like(arr)
+    torso_dx = int(round(s * 3.0))
+    if torso_dx >= 0:
+        out[:hip_y, torso_dx:] = arr[:hip_y, :sw - torso_dx]
+    else:
+        out[:hip_y, :sw + torso_dx] = arr[:hip_y, -torso_dx:]
+
+    # Left leg stride
+    l_dy = int(round(l_lift))
+    src_l = arr[hip_y:, :mid_x]
+    lh, lw = src_l.shape[:2]
+    dst_y0 = max(hip_y - 4, hip_y - l_dy)
+    copy_h = min(lh, sh - dst_y0)
+    if copy_h > 0:
+        x_dst0, x_src0 = max(0, l_dx), max(0, -l_dx)
+        cw = min(lw - x_src0, mid_x - x_dst0)
+        if cw > 0:
+            out[dst_y0:dst_y0+copy_h, x_dst0:x_dst0+cw] = src_l[:copy_h, x_src0:x_src0+cw]
+
+    # Right leg stride
+    r_dy = int(round(r_lift))
+    src_r = arr[hip_y:, mid_x:]
+    rh, rw = src_r.shape[:2]
+    dst_ry0 = max(hip_y - 4, hip_y - r_dy)
+    copy_rh = min(rh, sh - dst_ry0)
+    if copy_rh > 0:
+        x_dst0, x_src0 = max(mid_x, mid_x + r_dx), max(0, -r_dx)
+        cw = min(rw - x_src0, sw - x_dst0)
+        if cw > 0:
+            out[dst_ry0:dst_ry0+copy_rh, x_dst0:x_dst0+cw] = src_r[:copy_rh, x_src0:x_src0+cw]
+
+    return Image.fromarray(out, "RGBA").rotate(s * 2.0, resample=Image.Resampling.BICUBIC)
+
+def _render_character(char_key, t_global, local_t, viseme="X", expression="neutral", mirror=False, scale_h=720, night_tint=0.92, walk_stride=False, phase=0.0):
+    cache = _CACHE
+    meta = cache["rig_meta"][char_key]
+    orig_sp = cache["chars"][char_key]
+    sp = orig_sp.copy()
+
+    if walk_stride:
+        sp = smooth_walk_warp(sp, t_global, phase=phase, freq=3.4)
+
+    if meta.get("eyes") or meta.get("mouth"):
+        d = ImageDraw.Draw(sp, "RGBA")
+        sr, sg, sb = meta["skin_rgb"]
+        dark_line = (max(0, sr - 135), max(0, sg - 115), max(0, sb - 90), 255)
+        lip_dark = (max(0, sr - 95), max(0, sg - 85), max(0, sb - 65), 255)
+
+        if meta.get("eyes"):
+            bp = meta.get("blink_period", 3.2)
+            bo = meta.get("blink_offset", 0.5)
+            phase_b = (t_global + bo) % bp
+            if expression == "eyes_closed" or phase_b < 0.14:
+                for (ex, ey, rx, ry) in meta["eyes"]:
+                    d.ellipse([ex - rx - 2, ey - ry - 2, ex + rx + 2, ey + ry + 2], fill=(sr, sg, sb, 255))
+                    d.arc([ex - rx, ey - ry // 2, ex + rx, ey + ry], start=15, end=165, fill=dark_line, width=3)
+
+        if meta.get("mouth"):
+            mx, my, mrx, mry = meta["mouth"]
+            if expression == "smile" and viseme in ("X", "A"):
+                d.ellipse([mx - mrx - 2, my - mry - 2, mx + mrx + 2, my + mry + 3], fill=(sr, sg, sb, 255))
+                d.arc([mx - mrx, my - mry - 3, mx + mrx, my + mry + 2], start=15, end=165, fill=dark_line, width=3)
+            elif viseme != "X":
+                must_box = (max(0, mx - mrx - 14), max(0, my - 22), min(sp.width, mx + mrx + 14), max(1, my - 1))
+                must_crop = orig_sp.crop(must_box) if meta.get("mustache_overlap") else None
+
+                d.ellipse([mx - mrx - 2, my - mry - 1, mx + mrx + 2, my + mry + 4], fill=(sr, sg, sb, 255))
+                if viseme == "A":
+                    d.line([(mx - mrx + 2, my), (mx + mrx - 2, my)], fill=dark_line, width=3)
+                elif viseme == "B":
+                    d.rounded_rectangle([mx - mrx + 2, my - 3, mx + mrx - 2, my + 5], radius=4, fill=(75, 22, 26, 255), outline=dark_line, width=2)
+                    d.arc([mx - mrx + 4, my - 4, mx + mrx - 4, my + 1], start=190, end=350, fill=(240, 236, 228, 255), width=2)
+                elif viseme == "C":
+                    d.ellipse([mx - mrx + 2, my - 4, mx + mrx - 2, my + 8], fill=(80, 22, 28, 255), outline=dark_line, width=2)
+                    d.chord([mx - mrx + 5, my - 4, mx + mrx - 5, my + 2], start=180, end=360, fill=(240, 236, 228, 255))
+                    d.ellipse([mx - mrx // 2, my + 2, mx + mrx // 2, my + 7], fill=(168, 72, 74, 255))
+                elif viseme == "D":
+                    d.ellipse([mx - mrx + 1, my - 5, mx + mrx - 1, my + 10], fill=(74, 18, 24, 255), outline=dark_line, width=2)
+                    d.chord([mx - mrx + 5, my - 5, mx + mrx - 5, my + 2], start=180, end=360, fill=(240, 236, 228, 255))
+                    d.ellipse([mx - mrx // 2, my + 3, mx + mrx // 2, my + 9], fill=(172, 74, 76, 255))
+                elif viseme in ("E", "F"):
+                    rx_o = int(mrx * (0.58 if viseme == "F" else 0.72))
+                    ry_o = 7 if viseme == "F" else 8
+                    d.ellipse([mx - rx_o, my - ry_o + 2, mx + rx_o, my + ry_o + 2], fill=(74, 20, 26, 255), outline=dark_line, width=2)
+                elif viseme == "G":
+                    d.rounded_rectangle([mx - mrx + 3, my - 3, mx + mrx - 3, my + 5], radius=3, fill=(238, 234, 226, 255), outline=dark_line, width=2)
+                    d.line([(mx - mrx + 3, my + 2), (mx + mrx - 3, my + 2)], fill=lip_dark, width=2)
+                elif viseme == "H":
+                    d.ellipse([mx - mrx + 2, my - 4, mx + mrx - 2, my + 7], fill=(80, 22, 28, 255), outline=dark_line, width=2)
+                    d.ellipse([mx - mrx // 2, my, mx + mrx // 2, my + 6], fill=(180, 80, 80, 255))
+
+                if must_crop is not None:
+                    sp.alpha_composite(must_crop, (must_box[0], must_box[1]))
+
+    if mirror:
+        sp = sp.transpose(Image.FLIP_LEFT_RIGHT)
+
+    if night_tint < 0.99:
+        arr = np.array(sp, dtype=np.float32)
+        arr[:,:,0] *= night_tint * 0.94
+        arr[:,:,1] *= night_tint * 0.99
+        arr[:,:,2] *= min(1.06, night_tint * 1.09)
+        sp = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), "RGBA")
+
+    new_w = max(1, int(round(sp.width * (scale_h / sp.height))))
+    return sp.resize((new_w, int(round(scale_h))), Image.Resampling.LANCZOS)
+
+def _apply_wind_sway(canvas_rgb, t_global, strength=1.0):
+    arr = np.array(canvas_rgb, dtype=np.uint8)
+    ys = np.arange(H, dtype=np.float32)
+    weight = np.clip((0.72 * H - ys) / (0.72 * H), 0.0, 1.0) ** 1.4
+    shifts = (np.sin(t_global * 2.6 + ys * 0.016) * 5.0 * strength * weight).astype(np.int32)
+    out = np.empty_like(arr)
+    for y in range(H):
+        dx = shifts[y]
+        if dx == 0:
+            out[y] = arr[y]
+        elif dx > 0:
+            out[y, dx:] = arr[y, :W - dx]
+            out[y, :dx] = arr[y, 0:1]
+        else:
+            out[y, :W + dx] = arr[y, -dx:]
+            out[y, W + dx:] = arr[y, -1:]
+    return Image.fromarray(out, "RGB")
+
+def _apply_storm_rain(canvas_rgba, frame_idx, t_global, intensity=1.0):
+    rain = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    rd = ImageDraw.Draw(rain)
+    rng = np.random.default_rng(frame_idx * 7919 + 13)
+    n_drops = int(125 * intensity)
+    xs = rng.integers(0, W + 140, size=n_drops)
+    ys = rng.integers(-40, H, size=n_drops)
+    lens = rng.integers(24, 60, size=n_drops)
+    alphas = rng.integers(48, 120, size=n_drops)
+    for i in range(n_drops):
+        x0, y0, ln, al = int(xs[i]), int(ys[i]), int(lens[i]), int(alphas[i])
+        rd.line([(x0, y0), (x0 - int(ln * 0.30), y0 + ln)], fill=(195, 222, 255, al), width=1 if ln < 42 else 2)
+    canvas_rgba.alpha_composite(rain)
+    lt = t_global % 6.5
+    if 0.0 <= lt < 0.12:
+        flash = Image.new("RGBA", (W, H), (200, 225, 255, int(38 * (1.0 - lt / 0.12))))
+        canvas_rgba.alpha_composite(flash)
+    return canvas_rgba
+
+def _render_bg_ken_burns(bg_im, u, zoom0=1.0, zoom1=1.0, pan_x0=0.5, pan_x1=0.5, pan_y0=0.5, pan_y1=0.5):
+    bw, bh = bg_im.size
+    zoom = zoom0 + (zoom1 - zoom0) * u
+    px = pan_x0 + (pan_x1 - pan_x0) * u
+    py = pan_y0 + (pan_y1 - pan_y0) * u
+    cw, ch = bw / zoom, bh / zoom
+    x0, y0 = (bw - cw) * px, (bh - ch) * py
+    return bg_im.crop((int(round(x0)), int(round(y0)), int(round(x0 + cw)), int(round(y0 + ch)))).resize((W, H), Image.Resampling.BILINEAR)
+
+def _render_scrolling_road(local_t, speed_px=430.0):
+    tile = _CACHE["road_tile"]
+    tile_w = tile.width // 2
+    offset = int((-local_t * speed_px) % (tile_w * 2))
+    if offset + 1920 <= tile.width:
+        bg_crop = tile.crop((offset, 0, offset + 1920, 1080))
+    else:
+        p1_w = tile.width - offset
+        bg_crop = Image.new("RGB", (1920, 1080))
+        bg_crop.paste(tile.crop((offset, 0, tile.width, 1080)), (0, 0))
+        bg_crop.paste(tile.crop((0, 0, 1920 - p1_w, 1080)), (p1_w, 0))
+    return bg_crop.resize((W, H), Image.Resampling.BILINEAR).convert("RGBA")
+
+def _render_car_with_wheels(angle_deg, target_w=710):
+    car = _CACHE["car"].copy()
+    wf = _CACHE["w_front"].rotate(angle_deg, resample=Image.Resampling.BICUBIC)
+    wr = _CACHE["w_rear"].rotate(angle_deg, resample=Image.Resampling.BICUBIC)
+    fx, fy, fr = _CACHE["vmeta"]["front"]
+    rx, ry, rr = _CACHE["vmeta"]["rear"]
+    car.alpha_composite(wf, (fx - fr, fy - fr))
+    car.alpha_composite(wr, (rx - rr, ry - rr))
+    th = int(round(car.height * (target_w / car.width)))
+    return car.resize((target_w, th), Image.Resampling.LANCZOS)
+
+def render_frame_task(args):
+    frame_idx, t_global, shot, dvt_dir = args
+    cache = _load_assets(dvt_dir)
+    t0, t1 = shot["start"], shot["end"]
+    dur = max(0.01, t1 - t0)
+    local_t = max(0.0, t_global - t0)
+    u = min(1.0, local_t / dur)
+    u_smooth = u * u * (3 - 2 * u) if shot.get("ease", False) else u
+
+    stype = shot["type"]
+    if stype == "driving_car":
+        canvas = _render_scrolling_road(local_t, shot.get("scroll_speed", 430.0))
+        car_x = shot.get("car_x", 665)
+        bob = int(round(math.sin(local_t * 14.0) * 2.5))
+        car_y = shot.get("car_y", 495) + bob
+        car_w = shot.get("car_w", 710)
+        car_sp = _render_car_with_wheels(local_t * 540.0, target_w=car_w)
+        cx0, cy0 = car_x - car_sp.width // 2, car_y - car_sp.height // 2
+        hx, hy = cx0 + int(car_sp.width * 0.04), cy0 + int(car_sp.height * 0.48)
+        beam = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        bd = ImageDraw.Draw(beam)
+        bd.polygon([(hx, hy - 14), (hx, hy + 18), (hx - 430, hy + 135), (hx - 460, hy + 30)], fill=(255, 224, 72, 130))
+        bd.polygon([(hx, hy - 7), (hx, hy + 10), (hx - 350, hy + 98), (hx - 365, hy + 48)], fill=(255, 244, 140, 185))
+        canvas.alpha_composite(beam.filter(ImageFilter.GaussianBlur(radius=10)))
+        sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).ellipse([cx0 + 45, cy0 + car_sp.height - 26, cx0 + car_sp.width - 35, cy0 + car_sp.height + 16], fill=(0, 0, 0, 145))
+        canvas.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=8)))
+        canvas.alpha_composite(car_sp, (cx0, cy0))
+
+    elif stype == "front_car_approach":
+        bg_im = cache["bgs"][shot.get("bg", "village_dirt_road_night")]
+        bg_f = _render_bg_ken_burns(bg_im, u, zoom0=1.0, zoom1=1.10, pan_x0=0.5, pan_x1=0.5, pan_y0=0.5, pan_y1=0.55)
+        if shot.get("living_dholak", False):
+            canvas = animate_dholak_courtyard(bg_f, t_global)
+        else:
+            if shot.get("wind_sway", False):
+                bg_f = _apply_wind_sway(bg_f, t_global, shot.get("wind_strength", 1.0))
+            canvas = bg_f.convert("RGBA")
+        prop_name = shot.get("car_prop", "blue_car_front")
+        car_f = cache["props"][prop_name]
+        w0, w1 = shot.get("w0", 290), shot.get("w1", 640)
+        cw = int(round(w0 + (w1 - w0) * u))
+        ch = int(round(car_f.height * (cw / car_f.width)))
+        car_sp = car_f.resize((cw, ch), Image.Resampling.LANCZOS)
+        bob = int(round(math.sin(local_t * 16.0) * 2.5))
+        cx = int(round(shot.get("x0", 640) + (shot.get("x1", 640) - shot.get("x0", 640)) * u))
+        by = int(round(shot.get("y0", 545) + (shot.get("y1", 715) - shot.get("y0", 545)) * u)) + bob
+        glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        gd = ImageDraw.Draw(glow)
+        lx, rx = cx - int(cw * 0.34), cx + int(cw * 0.34)
+        hy = by - int(ch * 0.43)
+        r_out, r_in = int(cw * 0.28), int(cw * 0.14)
+        for gx in (lx, rx):
+            gd.ellipse([gx - r_out, hy - int(r_out*0.75), gx + r_out, hy + int(r_out*0.75)], fill=(255, 224, 60, 155))
+            gd.ellipse([gx - r_in, hy - int(r_in*0.75), gx + r_in, hy + int(r_in*0.75)], fill=(255, 248, 175, 215))
+        canvas.alpha_composite(car_sp, (cx - cw // 2, by - ch))
+        canvas.alpha_composite(glow.filter(ImageFilter.GaussianBlur(radius=22)))
+
+    elif stype == "driving_bike":
+        speed_px = shot.get("scroll_speed", 460.0)
+        if shot.get("brake", False):
+            speed_px = speed_px * max(0.05, 1.0 - u * 0.92)
+        canvas = _render_scrolling_road(local_t, speed_px)
+        prop_name = shot.get("bike_prop", "bike_riders_chandanpur")
+        bike = cache["props"][prop_name].copy()
+        bf, br = cache["props"].get(f"{prop_name}_wf"), cache["props"].get(f"{prop_name}_wr")
+        if bf is not None and br is not None:
+            ang = local_t * (580.0 if not shot.get("brake", False) else 220.0 * max(0.1, 1.0 - u))
+            bmeta = shot.get("wheel_meta", {"front": [141, 558, 92], "rear": [708, 558, 92]})
+            fx, fy, fr = bmeta["front"]
+            rx, ry, rr = bmeta["rear"]
+            bike.alpha_composite(bf.rotate(ang, resample=Image.Resampling.BICUBIC), (fx - fr, fy - fr))
+            bike.alpha_composite(br.rotate(ang, resample=Image.Resampling.BICUBIC), (rx - rr, ry - rr))
+
+        bw_t = shot.get("bike_w", 620)
+        bh_t = int(round(bike.height * (bw_t / bike.width)))
+        bike_sp = bike.resize((bw_t, bh_t), Image.Resampling.LANCZOS)
+        bob = int(round(math.sin(local_t * 15.0) * 2.5))
+        bx, by = shot.get("bike_x", 760), shot.get("bike_y", 425) + bob
+        bx0, by0 = bx - bw_t // 2, by - bh_t // 2
+        hx, hy = bx0 + int(bw_t * 0.22), by0 + int(bh_t * 0.43)
+        beam = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        bd = ImageDraw.Draw(beam)
+        bd.polygon([(hx, hy - 14), (hx, hy + 18), (hx - 500, hy + 145), (hx - 520, hy + 10)], fill=(255, 224, 65, 145))
+        bd.polygon([(hx, hy - 7), (hx, hy + 10), (hx - 390, hy + 105), (hx - 410, hy + 38)], fill=(255, 245, 155, 195))
+        canvas.alpha_composite(beam.filter(ImageFilter.GaussianBlur(radius=9)))
+        canvas.alpha_composite(bike_sp, (bx0, by0))
+
+    else:
+        bg_im = cache["bgs"][shot["bg"]]
+        bg_f = _render_bg_ken_burns(
+            bg_im, u_smooth,
+            zoom0=shot.get("zoom0", 1.0), zoom1=shot.get("zoom1", 1.0),
+            pan_x0=shot.get("pan_x0", 0.5), pan_x1=shot.get("pan_x1", 0.5),
+            pan_y0=shot.get("pan_y0", 0.5), pan_y1=shot.get("pan_y1", 0.5),
+        )
+        if shot.get("living_dholak", False):
+            canvas = animate_dholak_courtyard(bg_f, t_global)
+        else:
+            if shot.get("wind_sway", False):
+                bg_f = _apply_wind_sway(bg_f, t_global, shot.get("wind_strength", 1.0))
+            canvas = bg_f.convert("RGBA")
+
+        if shot.get("mist_overlay", False):
+            mist = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            md = ImageDraw.Draw(mist)
+            for k in range(4):
+                mx = int(((local_t * (55 + k*18) + k * 340) % (W + 460)) - 230)
+                my = 360 + k * 65 + int(math.sin(local_t * 1.3 + k) * 14)
+                md.ellipse([mx - 220, my - 45, mx + 220, my + 45], fill=(215, 232, 250, 48))
+            canvas.alpha_composite(mist.filter(ImageFilter.GaussianBlur(radius=28)))
+
+        if shot.get("parked_car_right"):
+            car_sp = _render_car_with_wheels(0.0, target_w=760)
+            px, py = shot.get("parked_car_x", 965), shot.get("parked_car_y", 385)
+            canvas.alpha_composite(car_sp, (px, py))
+            glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            gd = ImageDraw.Draw(glow)
+            gx, gy = px + 36, py + int(car_sp.height * 0.48)
+            gd.ellipse([gx - 110, gy - 85, gx + 110, gy + 85], fill=(255, 226, 65, 165))
+            gd.ellipse([gx - 55, gy - 42, gx + 55, gy + 42], fill=(255, 248, 170, 215))
+            canvas.alpha_composite(glow.filter(ImageFilter.GaussianBlur(radius=24)))
+
+        cam_z = shot.get("zoom0", 1.0) + (shot.get("zoom1", 1.0) - shot.get("zoom0", 1.0)) * u_smooth
+        z_ratio = cam_z / shot.get("zoom0", 1.0)
+        for ch in shot.get("characters", []):
+            ckey = ch["id"]
+            viseme = "X"
+            if ch.get("rhubarb"):
+                viseme = _get_viseme(cache["rhubarb"].get(ch["rhubarb"], []), local_t)
+            x0, x1 = ch["x"], ch.get("x1", ch["x"])
+            by0, by1 = ch["bottom_y"], ch.get("bottom_y1", ch["bottom_y"])
+            h0, h1 = ch["height"], ch.get("height1", ch["height"])
+            cx_base = x0 + (x1 - x0) * u
+            by_base = by0 + (by1 - by0) * u
+            h_base = h0 + (h1 - h0) * u
+            is_moving = (x1 != x0 or by1 != by0 or h1 != h0)
+            is_walk_stride = ch.get("walk_stride", False) or (is_moving and ("back" in ckey))
+            c_phase = ch.get("phase", 0.0)
+            if is_walk_stride:
+                bob_y = -int(round(abs(math.sin(t_global * 3.4 + c_phase)) * 5.0))
+            else:
+                bob_y = int(round(math.sin(t_global * 2.1 + c_phase) * 3.0))
+
+            sp = _render_character(
+                ckey, t_global, local_t,
+                viseme=viseme,
+                expression=ch.get("expression", "neutral"),
+                mirror=ch.get("mirror", False),
+                scale_h=h_base * z_ratio,
+                night_tint=ch.get("night_tint", 0.92),
+                walk_stride=is_walk_stride,
+                phase=c_phase,
+            )
+            cx = int(round(W / 2 + (cx_base - W / 2) * z_ratio))
+            by = int(round(H / 2 + (by_base - H / 2) * z_ratio)) + bob_y
+            if is_walk_stride:
+                sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                sw_sh = int(sp.width * 0.42)
+                ImageDraw.Draw(sh).ellipse([cx - sw_sh, by - 14, cx + sw_sh, by + 10], fill=(0, 0, 0, 125))
+                canvas.alpha_composite(sh.filter(ImageFilter.GaussianBlur(radius=6)))
+            canvas.alpha_composite(sp, (cx - sp.width // 2, by - sp.height))
+
+    if shot.get("storm_rain", False):
+        canvas = _apply_storm_rain(canvas, frame_idx, t_global, shot.get("rain_intensity", 1.0))
+
+    fade_in, fade_out = shot.get("fade_in", 0.0), shot.get("fade_out", 0.0)
+    alpha_fade = 1.0
+    if fade_in > 0 and local_t < fade_in:
+        alpha_fade = min(alpha_fade, local_t / fade_in)
+    if fade_out > 0 and (dur - local_t) < fade_out:
+        alpha_fade = min(alpha_fade, max(0.0, (dur - local_t) / fade_out))
+
+    rgb = canvas.convert("RGB")
+    if alpha_fade < 0.999:
+        rgb = Image.fromarray((np.array(rgb, dtype=np.float32) * alpha_fade).astype(np.uint8), "RGB")
+    return frame_idx, rgb.tobytes()
+
+def render_episode(manifest_path, dvt_dir, out_mp4, workers=None):
+    with open(manifest_path) as f:
+        ep = json.load(f)
+    duration = float(ep["duration"])
+    total_frames = int(round(duration * FPS))
+    shots = ep["shots"]
+    audio_path = ep["audio_path"]
+
+    tasks = []
+    for fi in range(total_frames):
+        t = fi / FPS
+        active = shots[-1]
+        for s in shots:
+            if s["start"] <= t < s["end"]:
+                active = s
+                break
+        tasks.append((fi, t, active, dvt_dir))
+
+    os.makedirs(os.path.dirname(out_mp4), exist_ok=True)
+    cmd = [
+        "ffmpeg", "-y",
+        "-f", "rawvideo", "-vcodec", "rawvideo",
+        "-s", f"{W}x{H}", "-pix_fmt", "rgb24", "-r", str(FPS),
+        "-i", "-", "-i", audio_path,
+        "-map", "0:v:0", "-map", "1:a:0",
+        "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
+        "-movflags", "+faststart", "-t", f"{duration:.3f}",
+        out_mp4
+    ]
+    t_start = time.time()
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    workers = workers or min(8, os.cpu_count() or 4)
+    with ProcessPoolExecutor(max_workers=workers) as ex:
+        for _, raw_bytes in ex.map(render_frame_task, tasks, chunksize=12):
+            proc.stdin.write(raw_bytes)
+    proc.stdin.close()
+    err = proc.stderr.read()
+    proc.wait()
+    if proc.returncode != 0:
+        raise RuntimeError(f"FFmpeg failed: {err.decode('utf-8', errors='ignore')[-500:]}")
+    elapsed = time.time() - t_start
+    print(f"Rendered {total_frames} frames -> {out_mp4} in {elapsed:.1f}s ({total_frames/elapsed:.1f} fps)")
+
+if __name__ == "__main__":
+    import sys
+    render_episode(sys.argv[1], sys.argv[2], sys.argv[3])
